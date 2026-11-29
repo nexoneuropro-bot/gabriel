@@ -60,3 +60,14 @@ Uma sprint pequena por sessão. **Não implementar a próxima sprint sem valida�
 - Próxima única ação: aprovar ou ajustar a demonstração integrada antes do backend real.
 
 - Prévia pública: https://nutricomp-demonstracao-2026.contato-ellobordados.chatgpt.site/ · publicação estática isolada via Sites, sem alterar o domínio oficial.
+
+
+## 29/11/2026 — Refinamento visual com banco real enviado
+
+Prévia HTTPS atualizada no mesmo endereço: https://nutricomp-demonstracao-2026.contato-ellobordados.chatgpt.site/
+
+Inventariados 22 fotos e 7 vídeos dos dois ZIPs enviados. Três fotos reais selecionadas para destaque, galeria, combos e preparo. Referência visual aplicada com verde/creme/cobre, tipografia editorial, benefícios e escolha assistida antes dos preços. Mantidos 350 g e totais 510/380/220, frete à parte.
+
+Testados 360/390/768/1440 px, ausência de rolagem lateral, menu móvel, carregamento da galeria, três combos e escolha assistida até resumo fictício sem envio. Testes automáticos de regras existentes passaram; console observado sem erros. [Captura computador](nutricomp-demo/real-desktop.jpg) · [Captura celular](nutricomp-demo/real-mobile.jpg). [Relatório e pendências](NUTRICOMP_REFINAMENTO_VISUAL_REAL.md).
+
+Publicação da demonstração confirmada como succeeded; fonte Sites d3b1b52c5ba04e2c7c0347bec86749a6f1ae6ac1. HostGator/site oficial sem alteração. Painéis permanecem simulação local; autenticação, cinco papéis e troca de senha no primeiro acesso são requisitos futuros, sem credenciais criadas. Aguardando aprovação antes do backend real ou outra sprint.
