@@ -71,3 +71,14 @@ Inventariados 22 fotos e 7 vídeos dos dois ZIPs enviados. Três fotos reais sel
 Testados 360/390/768/1440 px, ausência de rolagem lateral, menu móvel, carregamento da galeria, três combos e escolha assistida até resumo fictício sem envio. Testes automáticos de regras existentes passaram; console observado sem erros. [Captura computador](nutricomp-demo/real-desktop.jpg) · [Captura celular](nutricomp-demo/real-mobile.jpg). [Relatório e pendências](NUTRICOMP_REFINAMENTO_VISUAL_REAL.md).
 
 Publicação da demonstração confirmada como succeeded; fonte Sites d3b1b52c5ba04e2c7c0347bec86749a6f1ae6ac1. HostGator/site oficial sem alteração. Painéis permanecem simulação local; autenticação, cinco papéis e troca de senha no primeiro acesso são requisitos futuros, sem credenciais criadas. Aguardando aprovação antes do backend real ou outra sprint.
+
+
+## 29/11/2026 — Revisão da direção visual após avaliação do proprietário
+
+A versão anterior foi considerada insuficiente pelo proprietário. A referência enviada passou a orientar proporções e composição: destaque mais baixo, título em três linhas, faixa de benefícios, quatro cartões de receitas, escolha assistida em três colunas com celular ilustrativo, etapas e combos. Implementação reaproveita os fluxos da Sprint 0; alterações em premium-home.mjs e demo/premium.css.
+
+Direção adicional solicitada: associar a apresentação a comida natural, ervas, verduras e praticidade, incluindo marmitas transparentes e refeição aquecida no prato. A capa foi produzida com IA com base na foto real de proteína, purê e brócolis; a galeria conserva fotografias originais. O destaque identifica a imagem como apresentação com IA baseada no produto real. Não tratar como fotografia documental ou comprovação de ingredientes/composição de uma receita específica.
+
+Preservados 350 g, preços 30×17=510, 20×19=380, 10×22=220, frete à parte, demonstração local e ausência de envios reais. Site oficial e HostGator sem alterações. [Desktop](nutricomp-demo/premium-desktop.jpg) · [Celular](nutricomp-demo/premium-mobile.jpg) · [Escolha assistida](nutricomp-demo/premium-assistente.jpg).
+
+Verificação nesta revisão: 360, 390, 768 e 1440 px sem largura excedente; menu móvel abre/fecha; assistente abre; console sem erros observado; testes de regras test-demo.cjs passaram. O percurso completo até resumo fictício havia sido validado na entrega imediatamente anterior e seu código permanece preservado. Aprovação estética continua pendente; não iniciado backend real.
