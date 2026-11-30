@@ -1,4 +1,16 @@
-# Nutricomp 2.1 | Prévia premium com assistente de rotina
+# Nutricomp | Entrega editorial de 30/11/2026
+
+A versão atual fica em `demo/index.html`, com Fraunces e Inter locais, fotografias preservadas, carrosséis, assistente editável e catálogo aberto sob demanda. A referência visual não é usada como fundo da interface.
+
+- `npm run build`: gera a publicação estática em `dist/`, sem instalar dependências.
+- `npm test`: executa os testes comerciais e 1.080 combinações do assistente.
+- O Netlify está configurado para publicar `dist/`.
+- Gestão, cozinha e acompanhamento continuam demonstrativos e usam armazenamento local. O acesso profissional informa essa limitação. A abertura do WhatsApp exige que o visitante confirme o envio.
+- Dados e arquivos históricos recebidos no ZIP integral são preservados na entrega local; não fazem parte deste envio público. O site oficial não é alterado por este projeto.
+
+O conteúdo abaixo é o registro histórico da primeira prévia.
+
+## Nutricomp 2.1 | Prévia premium com assistente de rotina
 
 Site demonstrativo público e independente da loja atual, com 350 g por marmita, combos de 10, 20 ou 30 unidades e finalização via WhatsApp.
 

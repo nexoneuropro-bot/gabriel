@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0B2E21">
+  <title>Contato e Atendimento | Nutricomp</title>
+  <meta name="description" content="Entre em contato com a Nutricomp em São Paulo por e-mail ou WhatsApp. Tire dúvidas sobre cardápio, combos de 350 g, entregas e retirada.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="../fonts/fraunces-600.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../fonts/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <svg class="brand-mark" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43ZM12 23l15 25L43 14M27 48v5"/>
+        </svg>
+        <span class="brand-text">
+          <strong>NUTRICOMP</strong>
+          <small>MARMITAS SAUDÁVEIS CONGELADAS</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="../index.html">Início</a>
+        <a href="../index.html#cardapio">Cardápio</a>
+        <a href="../index.html#combos">Combos e preços</a>
+        <a href="../index.html#assistente">Me ajude a escolher</a>
+        <a href="../index.html#como-funciona">Como funciona</a>
+        <a href="index.html" class="is-active">Contato</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-controls="mainNav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="contact-hero">
+      <div class="wrap">
+        <p class="eyebrow">Atendimento humanizado · São Paulo/SP</p>
+        <h1>Fale com a Nutricomp</h1>
+        <p>Envie sua mensagem por e-mail ou fale com nossa equipe para tirar dúvidas sobre combos de 350&nbsp;g, frutos do mar, opções sob demanda, entregas e retirada.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding:56px 0 72px">
+      <div class="wrap contact-grid">
+        <div class="contact-card">
+          <h2>Enviar mensagem por e-mail</h2>
+          <p style="color:var(--ink-soft);font-size:14.5px;margin:0 0 18px">Preencha os campos abaixo. Na demonstração local, sua mensagem é validada e exibida como prévia sem envio SMTP real.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                Seu nome *
+                <input type="text" id="cName" autocomplete="name" required placeholder="Como podemos chamar você?">
+              </label>
+              <label class="field">
+                Seu e-mail *
+                <input type="email" id="cEmail" autocomplete="email" required placeholder="voce@exemplo.com">
+              </label>
+              <label class="field">
+                WhatsApp com DDD <small>(opcional)</small>
+                <input type="tel" id="cPhone" autocomplete="tel" placeholder="(11) 99999-9999">
+              </label>
+              <label class="field">
+                Assunto *
+                <select id="cSubject" required>
+                  <option value="Dúvida sobre combos e cardápio">Dúvida sobre combos e cardápio</option>
+                  <option value="Frete, entrega ou retirada">Frete, entrega ou retirada</option>
+                  <option value="Frutos do mar ou pedidos personalizados">Frutos do mar ou pedidos personalizados</option>
+                  <option value="Atendimento sobre solicitação enviada">Atendimento sobre solicitação enviada</option>
+                  <option value="Outro assunto">Outro assunto</option>
+                </select>
+              </label>
+              <label class="field span-2">
+                Mensagem *
+                <textarea id="cMessage" rows="5" required placeholder="Conte como podemos ajudar na sua rotina..."></textarea>
+              </label>
+            </div>
+
+            <label class="check-line">
+              <input type="checkbox" id="cPrivacy" required>
+              <span>Autorizo o uso dos dados informados exclusivamente para retorno deste contato. *</span>
+            </label>
+
+            <p class="form-error" id="contactError" role="alert"></p>
+
+            <div class="modal-actions" style="justify-content:flex-start">
+              <button type="submit" class="btn btn-primary">Enviar mensagem demonstrativa <span aria-hidden="true">›</span></button>
+              <a class="btn btn-outline-dark" href="../index.html#cardapio">Voltar ao cardápio</a>
+            </div>
+          </form>
+
+          <div class="order-result-box" id="contactResult" hidden></div>
+        </div>
+
+        <aside class="info-stack" aria-label="Informações institucionais de contato">
+          <div class="info-block">
+            <h3>Endereço e dados oficiais</h3>
+            <p><strong>Nutricomp Companhia de Nutrição Ltda.</strong><br>CNPJ 24.548.092/0001-07</p>
+            <p>Rua Comendador José Xavier Gouveia, 26<br>Bela Vista · São Paulo/SP · CEP 01319-060</p>
+            <p style="font-size:12.5px">Retirada no local mediante agendamento prévio confirmado pela equipe.</p>
+          </div>
+
+          <div class="info-block">
+            <h3>Entregas e horários</h3>
+            <p><strong>Entregas:</strong> de 10h às 18h ou conforme agendamento prévio.</p>
+            <p>O frete é calculado à parte conforme a distância e confirmado pela equipe.</p>
+          </div>
+
+          <div class="info-block">
+            <h3>WhatsApp e Instagram</h3>
+            <p><strong>WhatsApp comercial:</strong> (11) 93394-4302</p>
+            <p><strong>Instagram:</strong> <a href="https://www.instagram.com/nutricaonutricomp/" target="_blank" rel="noopener noreferrer" style="color:var(--copper-dark);font-weight:700">@nutricaonutricomp</a></p>
+            <a class="btn btn-dark" href="https://wa.me/5511933944302?text=Ol%C3%A1%2C%20Nutricomp!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20as%20marmitas." target="_blank" rel="noopener noreferrer" style="margin-top:8px">Conversar pelo WhatsApp</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-legal">
+      <span>Nutricomp Companhia de Nutrição Ltda. · CNPJ 24.548.092/0001-07 · Rua Comendador José Xavier Gouveia, 26 · Bela Vista, São Paulo/SP</span>
+      <span><a href="https://www.instagram.com/nutricaonutricomp/" target="_blank" rel="noopener noreferrer" style="color:#E7C294">@nutricaonutricomp</a></span>
+    </div>
+    <aside class="demo-bar" aria-label="Navegação da demonstração integrada">
+      <strong>Demonstração local · dados fictícios</strong>
+      <nav aria-label="Ambientes da demonstração">
+        <a href="../index.html">Vitrine</a>
+        <a href="index.html" aria-current="page">Contato</a>
+        <a href="../gestao/index.html">Gestão e Logística</a>
+        <a href="../cozinha/index.html">Cozinha</a>
+        <a href="../pedido/acompanhar/index.html">Acompanhar pedido</a>
+      </nav>
+    </aside>
+  </footer>
+
+  <script>
+    'use strict';
+    document.addEventListener('DOMContentLoaded', () => {
+      const nav = document.getElementById('mainNav');
+      const toggle = document.getElementById('navToggle');
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+
+      document.getElementById('contactForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const err = document.getElementById('contactError');
+        const box = document.getElementById('contactResult');
+        err.textContent = '';
+
+        const name = document.getElementById('cName').value.trim();
+        const email = document.getElementById('cEmail').value.trim();
+        const phone = document.getElementById('cPhone').value.trim();
+        const subject = document.getElementById('cSubject').value;
+        const msg = document.getElementById('cMessage').value.trim();
+        const privacy = document.getElementById('cPrivacy').checked;
+
+        if (name.length < 2) { err.textContent = 'Informe seu nome.'; document.getElementById('cName').focus(); return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Informe um endereço de e-mail válido.'; document.getElementById('cEmail').focus(); return; }
+        if (msg.length < 8) { err.textContent = 'Escreva sua mensagem (mínimo 8 caracteres).'; document.getElementById('cMessage').focus(); return; }
+        if (!privacy) { err.textContent = 'Marque a autorização de uso dos dados para retorno.'; document.getElementById('cPrivacy').focus(); return; }
+
+        const preview = [
+          'ASSUNTO: ' + subject,
+          'NOME: ' + name,
+          'E-MAIL: ' + email,
+          phone ? 'WHATSAPP: ' + phone : null,
+          '',
+          'MENSAGEM:',
+          msg
+        ].filter((v) => v !== null).join('\n');
+
+        box.hidden = false;
+        box.innerHTML = '<h3>Prévia de e-mail validada (demonstração local)</h3><p style="margin:0 0 8px;font-size:13.5px">Nenhum e-mail real foi disparado nesta demonstração estática. Na etapa de backend autorizado, este formulário enviará diretamente para a caixa comercial da Nutricomp.</p><pre class="message-preview"></pre>';
+        box.querySelector('pre').textContent = preview;
+        box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    });
+  </script>
+</body>
+</html>

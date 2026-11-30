@@ -1,0 +1,12 @@
+{
+  "name": "nutricomp-entrega-editorial",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build-site.mjs",
+    "test": "node test-demo.cjs && node test-assistant.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

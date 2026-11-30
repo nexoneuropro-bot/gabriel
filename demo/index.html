@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0B2E21">
+  <title>Marmitas Fit Congeladas de 350 g em São Paulo | Nutricomp</title>
+  <meta name="description" content="Marmitas congeladas de 350 g, com variedade, sabor caseiro e praticidade para almoço e jantar. Conheça o cardápio e monte seu combo.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="fonts/fraunces-600.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/fraunces-500-italic.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="media/hero-natural-mobile.webp" media="(max-width: 680px)" fetchpriority="high">
+  <link rel="preload" as="image" href="media/hero-natural.webp" media="(min-width: 681px)" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="editorial.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="inicio">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio">
+        <svg class="brand-mark" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43ZM12 23l15 25L43 14M27 48v5"/>
+        </svg>
+        <span class="brand-text">
+          <strong>NUTRICOMP</strong>
+          <small>COMIDA DE VERDADE</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#combos">Combos</a>
+        <a href="#assistente">Me ajude a escolher</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="contato/index.html">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="headerSearchBtn" aria-label="Pesquisar no cardápio">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+        </button>
+        <a class="icon-btn" href="pedido/acompanhar/index.html" aria-label="Acompanhar pedido (demonstração)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c1.6-3.6 4.5-5 8-5s6.4 1.4 8 5"/>
+          </svg>
+        </a>
+        <button type="button" class="icon-btn" id="headerCartBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12z"/>
+            <path d="M6 6 5 3H2"/>
+            <circle cx="9.5" cy="19.5" r="1.3"/>
+            <circle cx="17.5" cy="19.5" r="1.3"/>
+          </svg>
+          <span class="sr-only" id="headerCartSr">Ver minha seleção de marmitas (0 selecionadas)</span>
+          <span class="cart-badge" id="headerCartBadge" aria-hidden="true">0</span>
+        </button>
+      </div>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-controls="mainNav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 1. ABERTURA (HERO) -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-media">
+        <picture>
+          <source media="(max-width: 680px)" srcset="media/hero-natural-mobile.webp" type="image/webp">
+          <source srcset="media/hero-natural.webp" type="image/webp">
+          <img src="media/hero-natural.webp" alt="Prato servido com proteína, purê e legumes ao lado de marmitas de 350 g em embalagens transparentes, azeite, moedor de pimenta e ervas frescas" width="1280" height="853" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Marmitas congeladas em São Paulo</p>
+          <h1 id="heroTitle">Praticidade,<br>nutrição e sabor<em>na sua rotina.</em></h1>
+          <p class="hero-lead">Refeições completas, variadas e equilibradas, prontas em poucos minutos, com ingredientes selecionados e atendimento humanizado.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary cta-cardapio" id="ctaVerCardapio" href="#cardapio">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M15 3v8h3v10M15 3c2.5 0 4 2 4 5v3"/>
+              </svg>
+              <span>Ver cardápio</span>
+              <span class="arrow" aria-hidden="true">›</span>
+            </a>
+            <a class="btn btn-outline-light" href="#assistente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/>
+              </svg>
+              <span>Me ajude a escolher</span>
+              <span aria-hidden="true">›</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class="hero-caption">Apresentação ilustrativa</p>
+      <div class="hero-emblem" aria-hidden="true">
+        <svg viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg>
+        <strong>Comida<br>de verdade</strong>
+        <small>para o seu<br>dia a dia</small>
+      </div>
+    </section>
+
+    <!-- 2. BENEFÍCIOS COMPACTOS -->
+    <section class="benefits-strip" aria-label="Diferenciais Nutricomp">
+      <div class="wrap">
+        <div class="benefits-bar"><div class="benefit-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 8v5l3 2M9 2h6M18 4l2 2"/></svg><span>Mais tempo<br>para você</span></div><div class="benefit-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6v12M17.5 6v12M3 9v6M21 9v6M6.5 12h11"/></svg><span>Praticidade<br>na sua rotina</span></div><div class="benefit-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18c-.5 5.5-4 8-9 8s-8.5-2.5-9-8ZM8 22h8M12 10c-1-5 2-8 7-8 0 5-2 8-7 8ZM12 10 17 4"/></svg><span>Refeições<br>completas</span></div><div class="benefit-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20C2 8 9 2 21 3c1 12-6 18-18 17ZM3 20 18 6"/></svg><span>Variedade<br>de sabores</span></div><div class="benefit-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c5-6-3-13-8-6C7 0-1 7 4 13l8 8Z"/></svg><span>Atendimento<br>humanizado</span></div></div></div></section>
+
+    <!-- 3. RECEITAS EM DESTAQUE -->
+    <section class="recipes-section" id="receitas" aria-labelledby="receitasTitle">
+      <div class="wrap">
+        <div class="recipes-layout">
+          <div class="recipes-intro">
+            <h2 class="section-heading" id="receitasTitle">Conheça nossas<br> receitas<span class="copper-rule" aria-hidden="true"></span></h2>
+            <p>Pratos variados e saborosos em porções de 350&nbsp;g, preparados com ingredientes selecionados e o sabor caseiro que você já conhece.</p>
+            <a class="btn btn-primary" href="#cardapio">Ver cardápio completo <span aria-hidden="true">›</span></a>
+          </div>
+
+          <div class="recipes-carousel" role="region" aria-label="Receitas Nutricomp"><div class="recipes-cards" id="recipesTrack" tabindex="0" aria-label="Deslize para conhecer as receitas"><a class="recipe-card" href="#cardapio" data-quick-filter="frango"><div class="recipe-card-img"><img src="media/receita-pure-legumes.webp" alt="Apresentação ilustrativa da categoria: frango em crosta" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Ilustrativa</small></div><div class="recipe-card-body"><strong>Frango em crosta</strong><span>com purê de mandioquinha</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img src="media/receita-molho-caseiro.webp" alt="Apresentação ilustrativa da categoria: panqueca integral" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Ilustrativa</small></div><div class="recipe-card-body"><strong>Panqueca integral</strong><span>com carne de patinho</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img src="media/receita-almondegas-massa.webp" alt="Apresentação ilustrativa da categoria: almôndega de carne" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Ilustrativa</small></div><div class="recipe-card-body"><strong>Almôndega de carne</strong><span>com macarrão integral</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="frango"><div class="recipe-card-img"><img src="media/receita-proteina-arroz.webp" alt="Apresentação ilustrativa da categoria: frango desfiado" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Ilustrativa</small></div><div class="recipe-card-body"><strong>Frango desfiado</strong><span>com arroz 7 grãos e legumes</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="mar"><div class="recipe-card-img"><img src="media/reais/F02_20.webp" alt="Fotografia real Nutricomp: filé de peixe" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Foto real</small></div><div class="recipe-card-body"><strong>Filé de peixe</strong><span>com arroz 7 grãos e legumes</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img src="media/reais/F01_03.webp" alt="Fotografia real Nutricomp: almôndega de carne" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Foto real</small></div><div class="recipe-card-body"><strong>Almôndega de carne</strong><span>com macarrão integral</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a></div><button type="button" class="recipe-nav recipe-prev" id="recipesPrev" aria-label="Receitas anteriores">‹</button><button type="button" class="recipe-nav recipe-next" id="recipesNext" aria-label="Próximas receitas">›</button></div></div><p class="recipe-disclosure">Apresentações ilustrativas identificadas. A composição de cada receita está no cardápio.</p></div></section>
+
+    <!-- 4. ASSISTENTE "ME AJUDE A ESCOLHER" + PRÉVIA DINÂMICA EM CELULAR -->
+    <section class="assistant-section" id="assistente" aria-labelledby="assistenteTitle">
+      <svg class="botanical-accent botanical-left" viewBox="0 0 160 220" fill="none" aria-hidden="true">
+        <path d="M18 205C36 140 72 82 142 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <path d="M52 135C18 128 8 92 24 62c28 8 44 38 28 73Z" fill="currentColor"/>
+        <path d="M84 94C64 62 76 26 112 16c6 30-4 60-28 78Z" fill="currentColor" opacity=".75"/>
+        <path d="M74 146c32-12 68-2 82 26-28 18-62 12-82-26Z" fill="currentColor" opacity=".6"/>
+      </svg>
+      <svg class="botanical-accent botanical-right" viewBox="0 0 160 220" fill="none" aria-hidden="true">
+        <path d="M18 205C36 140 72 82 142 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <path d="M52 135C18 128 8 92 24 62c28 8 44 38 28 73Z" fill="currentColor"/>
+        <path d="M84 94C64 62 76 26 112 16c6 30-4 60-28 78Z" fill="currentColor" opacity=".75"/>
+      </svg>
+
+      <div class="wrap assistant-layout">
+        <div class="assistant-copy">
+          <h2 class="section-heading" id="assistenteTitle">Me ajude<br> a escolher</h2>
+          <span class="copper-rule" aria-hidden="true"></span>
+          <p>Conte como é a sua rotina e receba uma sugestão de cardápio pronta, variada e totalmente editável.</p>
+          <ul class="assistant-checks">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.3 2.3 4.7-5"/></svg>
+              <span>Rápido e interativo</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.3 2.3 4.7-5"/></svg>
+              <span>Rotina mista com seleção editável</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.3 2.3 4.7-5"/></svg>
+              <span>Você ajusta cada prato como preferir</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="assistant-card">
+          <h3>Como é a sua rotina?</h3>
+          <p class="assistant-hint">Você pode combinar mais de uma opção.</p>
+
+          <div class="routine-grid" role="group" aria-label="Escolha uma ou mais rotinas">
+            <button type="button" class="routine-chip" data-routine="trabalho" aria-pressed="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              <strong>Trabalho</strong>
+              <small>Praticidade fora</small>
+            </button>
+            <button type="button" class="routine-chip" data-routine="casa" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/><path d="M9 21v-7h6v7"/></svg>
+              <strong>Em casa</strong>
+              <small>Variedade e conforto</small>
+            </button>
+            <button type="button" class="routine-chip" data-routine="treino" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11"/></svg>
+              <strong>Treino</strong>
+              <small>Depois do treino</small>
+            </button>
+            <button type="button" class="routine-chip" data-routine="corridos" aria-pressed="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <strong>Dias corridos</strong>
+              <small>Prontas em minutos</small>
+            </button>
+          </div>
+
+          <div class="control-group">
+            <span class="control-label">Quando pretende comer as marmitas?</span>
+            <div class="pill-row" role="group" aria-label="Refeições">
+              <button type="button" class="pill-btn" data-meal="Almoço" aria-pressed="false">Almoço</button>
+              <button type="button" class="pill-btn" data-meal="Jantar" aria-pressed="false">Jantar</button>
+              <button type="button" class="pill-btn" data-meal="Almoço e jantar" aria-pressed="true">Almoço e jantar</button>
+            </div>
+          </div>
+
+          <details class="flavor-details"><summary>Personalizar sabores e frutos do mar</summary><div class="control-group">
+            <span class="control-label">Preferência de cardápio e variedade</span>
+            <div class="pill-row" role="group" aria-label="Preferência de cardápio">
+              <button type="button" class="pill-btn" data-pref="equilibrada" aria-pressed="true">Variedade equilibrada</button>
+              <button type="button" class="pill-btn" data-pref="proteinas" aria-pressed="false">Mais frango e carne</button>
+              <button type="button" class="pill-btn" data-pref="leve" aria-pressed="false">Purê e legumes</button>
+              <button type="button" class="pill-btn" data-pref="vegetariano" aria-pressed="false">Incluir vegetariano</button>
+            </div>
+            <label class="seafood-opt">
+              <input type="checkbox" id="assistIncludeSeafood">
+              <span>Incluir até 2 unidades de frutos do mar na sugestão (valor final no combo confirmado pela equipe)</span>
+            </label>
+          </div>
+
+          </details>
+          <div class="control-group">
+            <span class="control-label">Quantas marmitas de 350&nbsp;g você quer?</span>
+            <div class="assistant-bottom-row">
+              <div class="qty-pills" role="group" aria-label="Quantidade de marmitas">
+                <button type="button" class="qty-pill" data-assist-qty="10" aria-pressed="false">10</button>
+                <button type="button" class="qty-pill" data-assist-qty="20" aria-pressed="false">20</button>
+                <button type="button" class="qty-pill" data-assist-qty="30" aria-pressed="true">30</button>
+              </div>
+              <button type="button" class="btn btn-primary assistant-cta" id="generateSuggestionBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/></svg>
+                <span>Gerar minha sugestão</span>
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRÉVIA DINÂMICA EM FORMATO DE CELULAR (atualiza ao vivo!) -->
+        <aside class="assistant-phone" aria-label="Prévia dinâmica do cardápio sugerido" aria-live="polite">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-header">
+            <h3>Sua sugestão de cardápio</h3>
+            <span class="phone-pill" id="phoneQtyBadge">Combo de 30 marmitas</span>
+          </div>
+          <div class="phone-list" id="phoneLiveList">
+            <div class="phone-item">
+              <img src="media/receita-pure-legumes.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <div>
+                <strong>Frango com arroz 7 grãos e purê de mandioquinha</strong>
+                <small>6 unidades · 350 g</small>
+              </div>
+            </div>
+            <div class="phone-item">
+              <img src="media/receita-molho-caseiro.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <div>
+                <strong>Búrguer de patinho com arroz 7 grãos e legumes</strong>
+                <small>6 unidades · 350 g</small>
+              </div>
+            </div>
+            <div class="phone-item">
+              <img src="media/receita-almondegas-massa.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <div>
+                <strong>Sobrecoxa com arroz integral 7 grãos, feijão, cenoura, ervilha e brócolis</strong>
+                <small>6 unidades · 350 g</small>
+              </div>
+            </div>
+            <div class="phone-item">
+              <img src="media/receita-proteina-arroz.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <div>
+                <strong>Patinho desfiado com arroz 7 grãos e legumes</strong>
+                <small>6 unidades · 350 g</small>
+              </div>
+            </div>
+            <div class="phone-item">
+              <img src="media/receita-pure-legumes.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <div>
+                <strong>Frango em crosta com purê de mandioquinha</strong>
+                <small>6 unidades · 350 g</small>
+              </div>
+            </div>
+          </div>
+          <p class="phone-foot">Prévia ao vivo · você edita cada prato antes de solicitar.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. COMO FUNCIONA -->
+    <section class="steps-section" id="como-funciona" aria-labelledby="comoFuncionaTitle">
+      <div class="wrap steps-layout">
+        <div class="steps-intro">
+          <h2 class="section-heading" id="comoFuncionaTitle">Como funciona?</h2>
+          <p>É simples, prático e sem complicação.</p>
+        </div>
+
+        <div class="steps-grid"><article class="step-item"><svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-2 12H6ZM8 8l4-6 4 6M9 12v4M15 12v4"/></svg><h3 class="step-title"><span class="step-num">1.</span> Escolha seu combo</h3><p>Defina a quantidade ideal para a sua rotina.</p></article><article class="step-item"><svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18c-.5 5.5-4 8-9 8s-8.5-2.5-9-8ZM8 22h8M12 10c-1-5 2-8 7-8 0 5-2 8-7 8ZM12 10 17 4"/></svg><h3 class="step-title"><span class="step-num">2.</span> Monte seu cardápio</h3><p>Escolha suas receitas ou edite uma sugestão.</p></article><article class="step-item"><svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16a9 9 0 1 0-15 3l-2 3 5-1a9 9 0 0 0 12-5Z"/><path d="M8 7c0 5 4 9 9 9l1-3-3-1-1 1-3-3 1-1-1-3Z"/></svg><h3 class="step-title"><span class="step-num">3.</span> Confirme com a equipe</h3><p>Revise os pratos, o frete e a disponibilidade.</p></article><article class="step-item"><svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h12v12H2ZM14 9h4l4 4v4h-8M5 17a2 2 0 1 0 4 0M16 17a2 2 0 1 0 4 0"/></svg><h3 class="step-title"><span class="step-num">4.</span> Receba ou retire</h3><p>Suas marmitas no dia e horário combinados.</p></article></div></div></section>
+
+    <!-- 6. COMBOS E PREÇOS (ABAIXO DOS PRODUTOS E BENEFÍCIOS) -->
+    <section class="combos-section" id="combos" aria-labelledby="combosTitle">
+      <svg class="botanical-accent botanical-left" viewBox="0 0 160 220" fill="none" aria-hidden="true">
+        <path d="M18 205C36 140 72 82 142 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <path d="M52 135C18 128 8 92 24 62c28 8 44 38 28 73Z" fill="currentColor"/>
+      </svg>
+
+      <div class="wrap">
+        <div class="combos-top">
+          <div class="combos-intro">
+            <h2 class="section-heading" id="combosTitle">Nossos combos<span class="copper-rule" aria-hidden="true"></span></h2>
+            <p>Mais praticidade, variedade e economia para a sua semana. Todas as marmitas têm 350&nbsp;g.</p>
+          </div>
+
+          <div class="combos-grid">
+            <article class="combo-card is-featured" data-combo-card="30">
+              <div class="combo-thumb">
+                <span class="combo-badge">Mais escolhido</span>
+                <img src="media/combo-30.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes empilhadas" width="720" height="540" loading="lazy" decoding="async">
+              </div>
+              <div class="combo-body">
+                <small class="combo-prefix">Combo de</small>
+                <h3>30 marmitas</h3>
+                <span class="combo-weight">Porções de 350&nbsp;g</span>
+                <div class="combo-price-block">
+                  <strong class="combo-unit" data-unit-price="30">R$ 17,00 un.</strong>
+                  <span class="combo-total" data-total-price="30">Total R$ 510,00</span>
+                  <span class="combo-promo-note" data-promo-note="30" hidden></span>
+                </div>
+                <button type="button" class="btn btn-primary combo-btn" data-choose-combo="30" aria-label="Escolher combo de 30 marmitas">Escolher combo de 30</button>
+              </div>
+            </article>
+
+            <article class="combo-card" data-combo-card="20">
+              <div class="combo-thumb">
+                <img src="media/combo-20.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes variadas" width="720" height="540" loading="lazy" decoding="async">
+              </div>
+              <div class="combo-body">
+                <small class="combo-prefix">Combo de</small>
+                <h3>20 marmitas</h3>
+                <span class="combo-weight">Porções de 350&nbsp;g</span>
+                <div class="combo-price-block">
+                  <strong class="combo-unit" data-unit-price="20">R$ 19,00 un.</strong>
+                  <span class="combo-total" data-total-price="20">Total R$ 380,00</span>
+                  <span class="combo-promo-note" data-promo-note="20" hidden></span>
+                </div>
+                <button type="button" class="btn btn-dark combo-btn" data-choose-combo="20" aria-label="Escolher combo de 20 marmitas">Escolher combo de 20</button>
+              </div>
+            </article>
+
+            <article class="combo-card" data-combo-card="10">
+              <div class="combo-thumb">
+                <img src="media/combo-10.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes para experimentar o cardápio" width="720" height="540" loading="lazy" decoding="async">
+              </div>
+              <div class="combo-body">
+                <small class="combo-prefix">Combo de</small>
+                <h3>10 marmitas</h3>
+                <span class="combo-weight">Porções de 350&nbsp;g</span>
+                <div class="combo-price-block">
+                  <strong class="combo-unit" data-unit-price="10">R$ 22,00 un.</strong>
+                  <span class="combo-total" data-total-price="10">Total R$ 220,00</span>
+                  <span class="combo-promo-note" data-promo-note="10" hidden></span>
+                </div>
+                <button type="button" class="btn btn-dark combo-btn" data-choose-combo="10" aria-label="Escolher combo de 10 marmitas">Escolher combo de 10</button>
+              </div>
+            </article>
+
+            <aside class="other-options-card" aria-label="Outras opções de pedido">
+              <div class="combo-thumb">
+                <span class="combo-badge" style="background:#0B2E21;color:#F4C48A;border:1px solid rgba(226,161,109,0.5)">1 a 9 unidades</span>
+                <img src="media/receita-proteina-arroz.webp" alt="Marmita avulsa de 350 g em embalagem transparente com proteína fatiada, arroz e legumes" width="627" height="470" loading="lazy" decoding="async">
+              </div>
+              <div class="other-options-body">
+                <h3>Outras opções</h3>
+                <ul class="other-options-list">
+                  <li>
+                    Avulsas tradicionais (1 a 9 un.):
+                    <strong>R$ 25,00 cada</strong>
+                  </li>
+                  <li>
+                    Frutos do mar (avulsas):
+                    <strong>R$ 50,00 cada</strong>
+                  </li>
+                </ul>
+                <button type="button" class="btn btn-outline-light combo-btn" id="chooseAvulsasBtn">Montar avulsas</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="combos-info-bar">
+          <div class="combos-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/><path d="M18 12v.5M2 12l3-2v4Z"/></svg>
+            <span><strong>Frutos do mar:</strong> até 2 unidades por combo, com valor final confirmado pela equipe.</span>
+          </div>
+          <div class="combos-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            <span><strong>Entrega:</strong> frete à parte por distância; de 10h às 18h ou conforme agendamento prévio.</span>
+          </div>
+          <div class="combos-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><strong>Retirada:</strong> também disponível conforme agenda operacional da equipe.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BENEFÍCIOS EM PROFUNDIDADE -->
+    <section class="why-section" id="beneficios" aria-labelledby="beneficiosTitle">
+      <div class="wrap why-layout">
+        <div class="why-intro-col">
+          <h2 class="section-heading" id="beneficiosTitle">Por que escolher<br>a&nbsp;Nutricomp?</h2>
+          <div class="why-dish-accent" aria-hidden="true">
+            <img src="media/reais/F02_18.webp" alt="" width="1200" height="1250" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <h3>Economia de tempo</h3>
+            <p>Menos horas na cozinha e mais foco no que importa.</p>
+          </article>
+          <article class="why-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18c-.5 5.5-4 8-9 8s-8.5-2.5-9-8Z"/><path d="M8 21h8M9 4c-1.5 1.8 1.5 2.5 0 4M15 4c-1.5 1.8 1.5 2.5 0 4"/></svg>
+            <h3>Prontas em minutos</h3>
+            <p>Basta aquecer e servir no almoço ou no jantar.</p>
+          </article>
+          <article class="why-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6v12M17.5 6v12M3 9v6M21 9v6M6.5 12h11"/></svg>
+            <h3>Foco na sua rotina</h3>
+            <p>Variedade para o trabalho, a casa e o jantar nos dias corridos.</p>
+          </article>
+          <article class="why-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.55-.89 1.8 1.8 0 0 0-.004-1.79L17.4 10.6"/><path d="M14 14l-3 5 3 4"/><path d="M14.2 5.4a1.8 1.8 0 0 0-3.1 0L8.5 10"/></svg>
+            <h3>Menos desperdício</h3>
+            <p>Cada refeição porcionada na medida certa para evitar sobras.</p>
+          </article>
+          <article class="why-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20C2 8 9 2 21 3c1 12-6 18-18 17ZM3 20 18 6"/></svg>
+            <h3>Variedade à mesa</h3>
+            <p>Receitas diferentes para organizar a semana com mais sabor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CARDÁPIO SELECIONÁVEL COMPLETO E MONTADOR DE COMBO -->
+    <section class="catalog-section" id="cardapio" aria-labelledby="cardapioTitle" role="dialog" aria-modal="true" hidden>
+      <div class="catalog-dialog-top"><span>Nutricomp · seu cardápio</span><button type="button" id="closeCatalogBtn" class="catalog-close" aria-label="Fechar cardápio">Fechar <span aria-hidden="true">×</span></button></div>
+      <div class="wrap" id="montagem">
+        <div class="catalog-header">
+          <div>
+            <p class="eyebrow">Cardápio completo liberado · Porções de 350&nbsp;g</p>
+            <h2 class="section-heading" id="cardapioTitle" tabindex="-1">Monte seu combo<span class="copper-rule" aria-hidden="true"></span></h2>
+            <p>Todo o cardápio está liberado para seleção. Escolha o tamanho do combo (ou avulsas de 1 a 9 unidades) e ajuste as quantidades de cada prato. Sua seleção permanece salva enquanto você navega.</p>
+          </div>
+          <button type="button" class="btn btn-outline-dark" id="openAssistantFromCatalog">Usar assistente de rotina</button>
+        </div>
+
+        <div class="mode-bar" role="group" aria-label="Escolher modalidade do pedido">
+          <button type="button" class="mode-btn" data-mode="30" aria-pressed="true">
+            Combo 30 marmitas
+            <small data-mode-sub="30">R$ 17,00 un. · Total R$ 510,00</small>
+          </button>
+          <button type="button" class="mode-btn" data-mode="20" aria-pressed="false">
+            Combo 20 marmitas
+            <small data-mode-sub="20">R$ 19,00 un. · Total R$ 380,00</small>
+          </button>
+          <button type="button" class="mode-btn" data-mode="10" aria-pressed="false">
+            Combo 10 marmitas
+            <small data-mode-sub="10">R$ 22,00 un. · Total R$ 220,00</small>
+          </button>
+          <button type="button" class="mode-btn" data-mode="avulsa" aria-pressed="false">
+            Avulsas (1 a 9 un.)
+            <small>Tradicional R$ 25,00 · Frutos do mar R$ 50,00</small>
+          </button>
+        </div>
+
+        <div class="builder-status-bar" aria-live="polite">
+          <div>
+            <div class="builder-status-top">
+              <strong id="builderTitle">Combo 30 · 0 de 30 marmitas selecionadas</strong>
+              <span class="seafood-pill" id="seafoodPill">Frutos do mar no combo: 0 de 2</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="builderProgress"></div>
+            </div>
+            <p class="builder-status-msg" id="builderHint">Adicione pratos abaixo até completar as 30 unidades do combo.</p>
+          </div>
+
+          <div class="builder-summary-actions">
+            <div class="builder-price-box">
+              <strong id="builderPrice">R$ 510,00</strong>
+              <small id="builderPriceNote">Valor-base sem frete</small>
+            </div>
+            <button type="button" class="btn btn-primary" id="openCheckoutBtn" disabled>Revisar e solicitar <span aria-hidden="true">›</span></button>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <label for="menuSearch" class="sr-only">Pesquisar prato ou ingrediente</label>
+          <input type="search" id="menuSearch" class="search-input" placeholder="Buscar prato, código ou ingrediente...">
+
+          <div class="filter-pills" role="group" aria-label="Filtrar categoria do cardápio">
+            <button type="button" class="filter-btn" data-filter="todos" aria-pressed="true">Todos (23)</button>
+            <button type="button" class="filter-btn" data-filter="bovina" aria-pressed="false">Bovina</button>
+            <button type="button" class="filter-btn" data-filter="frango" aria-pressed="false">Frango</button>
+            <button type="button" class="filter-btn" data-filter="suina" aria-pressed="false">Suína</button>
+            <button type="button" class="filter-btn" data-filter="mar" aria-pressed="false">Frutos do mar (até 2)</button>
+            <button type="button" class="filter-btn" data-filter="vegetariano" aria-pressed="false">Vegetariano</button>
+          </div>
+        </div>
+
+        <div class="dish-grid" id="dishGrid"></div>
+
+        <div class="catalog-footer-bar">
+          <p class="section-disclosure" style="margin:0">Porções padronizadas de 350&nbsp;g · Frutos do mar: até 2 unidades por combo.</p>
+          <button type="button" class="btn btn-outline-dark" id="clearSelectionBtn">Limpar seleção</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. SOBRE NÓS + FOTOS REAIS DA COZINHA -->
+    <section class="about-section" id="sobre" aria-labelledby="sobreTitle">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2 class="section-heading" id="sobreTitle">Nossa cozinha</h2>
+          <h3>Cuidado em cada etapa</h3><span class="copper-rule" aria-hidden="true"></span>
+          <p>Receitas preparadas com cuidado, porções de 350&nbsp;g e embalagens transparentes. Da nossa cozinha para a sua rotina.</p><p class="real-photo-note">Fotografias reais da Nutricomp.</p>
+        </div>
+
+        <div class="real-carousel" aria-roledescription="carousel" aria-label="Fotos reais da cozinha Nutricomp">
+          <div class="real-carousel-track" id="realCarouselTrack">
+            <figure class="real-carousel-slide">
+              <img src="media/reais/F02_18.webp" alt="Proteína fatiada com arroz integral 7 grãos, ervilha, cenoura e brócolis na cozinha Nutricomp" width="1200" height="1250" loading="lazy" decoding="async">
+              <figcaption>Proteína fatiada com arroz integral 7 grãos e legumes frescos.</figcaption>
+            </figure>
+            <figure class="real-carousel-slide">
+              <img src="media/reais/F01_03.webp" alt="Almôndegas ao molho caseiro com macarrão em embalagem transparente de 350 g" width="1600" height="1200" loading="lazy" decoding="async">
+              <figcaption>Almôndegas ao molho caseiro na embalagem transparente de 350&nbsp;g.</figcaption>
+            </figure>
+            <figure class="real-carousel-slide">
+              <img src="media/reais/F02_04.webp" alt="Marmitas de 350 g com purê dourado, cubos de frango temperado e brócolis" width="1200" height="1600" loading="lazy" decoding="async">
+              <figcaption>Porções de 350&nbsp;g com purê, proteína temperada e brócolis.</figcaption>
+            </figure>
+            <figure class="real-carousel-slide">
+              <img src="media/reais/F02_20.webp" alt="Filé de peixe grelhado com legumes em embalagem transparente Nutricomp" width="1200" height="1600" loading="lazy" decoding="async">
+              <figcaption>Filé de peixe grelhado com legumes na medida certa.</figcaption>
+            </figure>
+            <figure class="real-carousel-slide">
+              <img src="media/reais/F01_02.webp" alt="Marmitas de almôndegas e macarrão com manjericão fresco prontas para resfriamento" width="1600" height="1200" loading="lazy" decoding="async">
+              <figcaption>Preparo sob demanda com ervas frescas antes do congelamento.</figcaption>
+            </figure>
+            <figure class="real-carousel-slide"><img src="media/preparo-real-legumes.jpeg" alt="Preparo real de legumes na cozinha Nutricomp" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>O cuidado no preparo dos legumes.</figcaption></figure>
+            <figure class="real-carousel-slide"><img src="media/marmita-real-destaque.jpeg" alt="Marmita real Nutricomp em embalagem transparente" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Comida de verdade na embalagem transparente.</figcaption></figure>
+          </div>
+          <div class="carousel-controls">
+            <div class="carousel-dots" id="realCarouselDots" aria-label="Selecionar foto">
+              <button type="button" class="carousel-dot" data-slide="0" aria-current="true" aria-label="Foto 1"></button>
+              <button type="button" class="carousel-dot" data-slide="1" aria-current="false" aria-label="Foto 2"></button>
+              <button type="button" class="carousel-dot" data-slide="2" aria-current="false" aria-label="Foto 3"></button>
+              <button type="button" class="carousel-dot" data-slide="3" aria-current="false" aria-label="Foto 4"></button>
+              <button type="button" class="carousel-dot" data-slide="4" aria-current="false" aria-label="Foto 5"></button><button type="button" class="carousel-dot" data-slide="5" aria-current="false" aria-label="Foto 6"></button><button type="button" class="carousel-dot" data-slide="6" aria-current="false" aria-label="Foto 7"></button>
+            </div>
+            <div class="carousel-nav">
+              <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Foto anterior">‹</button>
+              <button type="button" class="carousel-btn" id="carouselNext" aria-label="Próxima foto">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-grid"><div class="footer-identity"><a class="brand" href="#inicio">
+        <svg class="brand-mark" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43ZM12 23l15 25L43 14M27 48v5"/>
+        </svg>
+        <span class="brand-text">
+          <strong>NUTRICOMP</strong>
+          <small>COMIDA DE VERDADE</small>
+        </span>
+      </a><span class="footer-company">Nutricomp Companhia de Nutrição Ltda.<br>CNPJ 24.548.092/0001-07</span></div><a class="footer-contact" href="https://wa.me/5511933944302" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16a9 9 0 1 0-15 3l-2 3 5-1a9 9 0 0 0 12-5Z"/><path d="M8 7c0 5 4 9 9 9l1-3-3-1-1 1-3-3 1-1-1-3Z"/></svg><span>Fale com a gente<strong>(11) 93394-4302</strong></span></a><a class="footer-contact" href="https://www.instagram.com/nutricaonutricomp/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg><span>Instagram<strong>@nutricaonutricomp</strong></span></a><address class="footer-address">Rua Comendador José Xavier Gouveia, 26<br>Bela Vista · São Paulo/SP · CEP 01319-060</address></div><div class="wrap footer-legal"><span>© 2026 Nutricomp · Comida de verdade</span><nav aria-label="Links institucionais"><a href="contato/index.html">Contato</a><a href="privacidade/index.html">Política de privacidade</a><a class="professional-link" href="profissional/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Acesso profissional</a></nav></div></footer>
+
+  <!-- BALÃO FLUTUANTE WHATSAPP DE CONTATO -->
+  
+
+  <!-- MODAL: CONTATO WHATSAPP (DEMONSTRAÇÃO) -->
+  <div class="overlay" id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitle" aria-hidden="true">
+    <div class="modal-dialog" style="width:min(540px,100%)">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" style="margin:0;color:var(--copper-dark)">Atendimento humanizado</p>
+          <h2 id="waModalTitle">Fale com a Nutricomp</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="waModal" aria-label="Fechar janela de contato">×</button>
+      </div>
+      <p style="margin:0 0 12px;color:var(--ink-soft)">Nossa equipe está disponível para tirar dúvidas sobre pratos, combos de 350&nbsp;g, frutos do mar, frete e entregas (de 10h às 18h ou conforme agendamento prévio).</p>
+      <div class="notice-box">
+        <strong>Prévia demonstrativa:</strong> nesta versão de aprovação, o botão de WhatsApp não dispara mensagens externas reais. Na publicação oficial, ele abrirá diretamente o canal comercial confirmado da Nutricomp (sempre sem dados privados ou rotas internas).
+      </div>
+      <div class="modal-actions" style="justify-content:flex-start">
+        <a class="btn btn-primary" href="contato/index.html">Ir para página de Contato e E-mail <span aria-hidden="true">›</span></a>
+        <button type="button" class="btn btn-outline-dark" data-close-modal="waModal">Continuar na vitrine</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: SUGESTÃO EDITÁVEL DO ASSISTENTE -->
+  <div class="overlay" id="suggestionModal" role="dialog" aria-modal="true" aria-labelledby="suggestionModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" style="margin:0;color:var(--copper-dark)">Sugestão editável · Catálogo real disponível</p>
+          <h2 id="suggestionModalTitle">Seu cardápio sugerido</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="suggestionModal" aria-label="Fechar sugestão">×</button>
+      </div>
+      <p id="suggestionSubtitle" style="margin:0 0 12px;color:var(--ink-soft);font-size:14.5px"></p>
+      <div class="notice-box" id="suggestionMetaNote"></div>
+      <div class="suggestion-list" id="suggestionRows"></div>
+      <p id="suggestionValidation" class="form-error" role="status" aria-live="polite"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline-dark" id="applyToCatalogBtn">Aplicar e editar no cardápio</button>
+        <button type="button" class="btn btn-primary" id="applyAndCheckoutBtn">Aplicar e ir para solicitação <span aria-hidden="true">›</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: FICHA SIMPLIFICADA DE SOLICITAÇÃO -->
+  <div class="overlay" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" style="margin:0;color:var(--copper-dark)">Solicitação simplificada · Sem pagamento online</p>
+          <h2 id="checkoutModalTitle">Enviar solicitação de pedido</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="checkoutModal" aria-label="Fechar ficha">×</button>
+      </div>
+
+      <div class="summary-box" id="checkoutSummary"></div>
+
+      <div class="notice-box">
+        <strong>Pagamento somente após aprovação comercial:</strong> esta ficha envia uma <strong>solicitação</strong> para conferência de disponibilidade, frete e valor final. O site não cobra online nem exibe PIX/QR nesta etapa.
+      </div>
+
+      <form id="checkoutForm" novalidate>
+        <div class="form-grid">
+          <label class="field span-2">
+            Nome completo ou razão social *
+            <input type="text" id="customerName" autocomplete="name" required placeholder="Ex.: Ana Paula Oliveira">
+          </label>
+          <label class="field span-2">
+            WhatsApp com DDD *
+            <input type="tel" id="customerPhone" autocomplete="tel" inputmode="tel" maxlength="16" required placeholder="(11) 99999-9999" aria-describedby="whatsappRequiredHelp whatsappOpsHelp">
+            <small id="whatsappRequiredHelp" style="color:var(--ink);font-weight:600;line-height:1.42;margin-top:2px">Informe seu WhatsApp para receber a confirmação do pedido, as atualizações do preparo e as informações sobre sua entrega ou retirada.</small>
+            <small id="whatsappOpsHelp" style="color:var(--ink-soft);line-height:1.38">Enquanto o envio automático não estiver integrado, as atualizações serão realizadas pela nossa equipe de atendimento. Não exige criação de conta.</small>
+          </label>
+          <label class="field">
+            E-mail <small>(opcional)</small>
+            <input type="email" id="customerEmail" autocomplete="email" placeholder="seuemail@exemplo.com">
+          </label>
+          <label class="field">
+            CPF ou CNPJ <small>(opcional — nunca enviado por WhatsApp)</small>
+            <input type="text" id="customerDoc" maxlength="18" placeholder="Opcional">
+          </label>
+        </div>
+
+        <fieldset class="fieldset-clean">
+          <legend>Modalidade de recebimento *</legend>
+          <div class="radio-row">
+            <label><input type="radio" name="deliveryType" value="entrega" checked> Entrega (frete a confirmar · 10h às 18h ou agendamento prévio)</label>
+            <label><input type="radio" name="deliveryType" value="retirada"> Retirada no local</label>
+          </div>
+        </fieldset>
+
+        <div id="deliveryAddressFields">
+          <div class="form-grid">
+            <label class="field">
+              CEP *
+              <div class="cep-row">
+                <input type="text" id="addrCep" inputmode="numeric" maxlength="9" placeholder="01310-200">
+                <button type="button" id="lookupCepBtn">Buscar CEP</button>
+              </div>
+              <small id="cepStatus" aria-live="polite">Você pode buscar pelo CEP ou preencher manualmente.</small>
+            </label>
+            <label class="field">
+              Rua / Avenida *
+              <input type="text" id="addrStreet" autocomplete="address-line1" placeholder="Nome do logradouro">
+            </label>
+            <label class="field">
+              Número *
+              <input type="text" id="addrNumber" placeholder="Nº ou S/N">
+            </label>
+            <label class="field">
+              Complemento <small>(opcional)</small>
+              <input type="text" id="addrComplement" autocomplete="address-line2" placeholder="Apto, bloco, sala">
+            </label>
+            <label class="field">
+              Bairro *
+              <input type="text" id="addrNeighborhood" placeholder="Bairro">
+            </label>
+            <label class="field">
+              Cidade *
+              <input type="text" id="addrCity" autocomplete="address-level2" placeholder="São Paulo">
+            </label>
+            <label class="field">
+              UF *
+              <input type="text" id="addrUf" maxlength="2" autocomplete="address-level1" placeholder="SP">
+            </label>
+            <label class="field">
+              Ponto de referência <small>(opcional)</small>
+              <input type="text" id="addrReference" placeholder="Ex.: Próximo ao metrô">
+            </label>
+          </div>
+        </div>
+
+        <div class="form-grid" style="margin-top:12px">
+          <label class="field">
+            Data preferida <small>(opcional — sujeita à confirmação)</small>
+            <input type="date" id="preferredDate">
+          </label>
+          <label class="field span-2">
+            Observações <small>(opcional)</small>
+            <textarea id="orderNotes" rows="2" placeholder="Preferências de horário, portaria ou recados para a equipe"></textarea>
+          </label>
+        </div>
+
+        <label class="check-line">
+          <input type="checkbox" id="marketingOptin">
+          <span>Quero receber novidades e ofertas promocionais por WhatsApp (opcional — separado das atualizações operacionais do seu pedido).</span>
+        </label>
+
+        <label class="check-line">
+          <input type="checkbox" id="privacyAccept" required>
+          <span>Autorizo o uso dos dados informados exclusivamente para atender esta solicitação de pedido. *</span>
+        </label>
+
+        <p class="form-error" id="checkoutError" role="alert"></p>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline-dark" data-close-modal="checkoutModal">Voltar e editar pratos</button>
+          <button type="submit" class="btn btn-primary" id="submitRequestBtn">Enviar solicitação demonstrativa <span aria-hidden="true">›</span></button>
+        </div>
+      </form>
+
+      <div class="order-result-box" id="orderResultBox" hidden></div>
+    </div>
+  </div>
+
+  <script src="catalog.js" defer></script>
+  <script src="core.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="editorial.js" defer></script>
+</body>
+</html>

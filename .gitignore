@@ -1,0 +1,10 @@
+
+.netlify/
+
+
+.netlify/
+**/.netlify/
+
+
+node_modules/
+dist/
