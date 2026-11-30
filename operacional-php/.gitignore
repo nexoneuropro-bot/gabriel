@@ -1,0 +1,5 @@
+private-data/
+*.sqlite
+*.sqlite-*
+nutricomp-config.php
+.env

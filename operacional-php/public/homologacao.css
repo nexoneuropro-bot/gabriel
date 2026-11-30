@@ -1,0 +1,86 @@
+/* Homologação 30/11: fluxo natural, sem coordenadas absolutas para conteúdo dos combos. */
+.fidelity-reference .combos-section { height:auto; min-height:0; padding-block:clamp(26px,3vw,46px); }
+.fidelity-reference .combos-top { height:auto; min-height:0; gap:clamp(16px,1.6vw,24px); align-items:start; }
+.fidelity-reference .combos-intro h2 { white-space:normal; }
+.fidelity-reference .combos-grid { height:auto; min-width:0; display:grid; gap:12px; align-items:stretch; grid-template-columns:repeat(4,minmax(0,1fr)); }
+.fidelity-reference .combos-grid :is(.combo-card,.other-options-card) { height:auto; min-height:0; min-width:0; display:grid; grid-template-columns:minmax(0,37%) minmax(0,1fr); grid-template-rows:auto 1fr auto; align-content:start; align-items:center; gap:10px 9px; padding:17px 13px 12px; border-radius:17px; overflow:visible; background:linear-gradient(120deg,#fff9e8,#f7e9cd); color:#0d2315; }
+.fidelity-reference .combos-grid :is(.combo-card,.other-options-card) .combo-thumb { position:static; grid-column:1; grid-row:1 / 4; align-self:start; width:100%; height:auto; aspect-ratio:4/3; padding:0; margin:0; background:transparent; border:0; border-radius:9px; overflow:visible; }
+.fidelity-reference .combos-grid .combo-thumb img { width:100%; height:100%; object-fit:contain; border-radius:8px; filter:none; }
+.fidelity-reference .combos-grid .other-options-card .combo-thumb img { mask-image:none; object-fit:contain; }
+.fidelity-reference .combos-grid :is(.combo-body,.other-options-body) { display:contents; }
+.fidelity-reference .combos-grid .combo-prefix { grid-column:2; grid-row:1; margin:0; font-size:12px; line-height:1.2; color:#213a28; }
+.fidelity-reference .combos-grid :is(.combo-body,.other-options-body) h3 { grid-column:2; grid-row:2; margin:0; min-width:0; min-height:0; font-size:clamp(16px,1.3vw,20px); font-weight:750; line-height:1.14; letter-spacing:-.035em; white-space:normal; overflow-wrap:normal; color:#0d2315; }
+.fidelity-reference .combos-grid .combo-weight,.fidelity-reference .combos-grid .avulsas-range { grid-column:2; grid-row:3; margin:0; max-width:none; min-height:0; font-size:12px; line-height:1.25; white-space:normal; color:#213a28; }
+.fidelity-reference .combos-grid .other-options-body h3 { grid-row:1 / 3; align-self:end; }
+.fidelity-reference .combos-grid .combo-price-block { grid-column:1/-1; grid-row:4; position:static; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:6px; align-items:end; margin:0; padding:10px 0 0; border-top:1px solid #dfd0ae; min-width:0; }
+.fidelity-reference .combos-grid .unit-column,.fidelity-reference .combos-grid .total-column { min-width:0; text-align:left; margin:0; }
+.fidelity-reference .combos-grid .total-column { padding-left:7px; border-left:1px solid #dfd0ae; }
+.fidelity-reference .combos-grid .combo-unit { font-size:clamp(18px,1.55vw,23px); line-height:1.12; font-weight:800; letter-spacing:-.055em; white-space:normal; color:#10291c; }
+.fidelity-reference .combos-grid .combo-total { display:block; font-size:clamp(15px,1.2vw,18px); line-height:1.2; font-weight:750; margin:2px 0 0; letter-spacing:-.04em; white-space:normal; color:#10291c; }
+.fidelity-reference .combos-grid :is(.unit-column,.total-column)>small { display:block; font-size:11px; line-height:1.2; white-space:normal; color:#334a36; margin:0; }
+.fidelity-reference .combos-grid .combo-promo-note { position:static; grid-column:1/-1; font-size:11px; padding:4px; margin:0; }
+.fidelity-reference .combos-grid .combo-promo-note[hidden] { display:none!important; }
+.fidelity-reference .combos-grid .other-options-list { position:static; grid-column:1/-1; grid-row:4; list-style:none; display:grid; gap:5px; border-top:1px solid #dfd0ae; padding:10px 0 0; margin:0; font-size:12px; line-height:1.25; color:#10291c; }
+.fidelity-reference .combos-grid .other-options-list li { display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px; }
+.fidelity-reference .combos-grid .other-options-list strong { display:inline; font-size:14px; margin:0; color:#10291c; }
+.fidelity-reference .combos-grid .combo-btn { position:static; grid-row:5; grid-column:1/-1; inset:auto; align-self:end; opacity:1; width:100%; height:auto; min-height:38px; padding:8px 5px; margin:0; border:1px solid #185037; border-radius:9px; background:#16442e!important; color:#fff9eb; box-shadow:none!important; font-size:12px; font-weight:700; white-space:normal; line-height:1.2; transform:none; }
+.fidelity-reference .combos-grid .combo-btn:hover { background:#0b2e21!important; }
+.fidelity-reference .combos-grid .combo-btn:focus-visible { outline:3px solid #b56b2c; outline-offset:2px; }
+.fidelity-reference .combos-grid .is-featured .combo-btn { background:#a95825!important; border-color:#a95825; }
+.fidelity-reference .combos-grid .is-featured .combo-badge { position:absolute; top:-13px; left:50%; transform:translateX(-50%); font-size:11px; line-height:1.2; padding:5px 10px; white-space:nowrap; color:#10291c; }
+.fidelity-reference .combos-grid .other-options-card .combo-badge { display:none; }
+.fidelity-reference .combos-info-bar { height:auto; width:min(100%,1068px); max-width:100%; padding:12px 18px; margin:16px auto 0; }
+.fidelity-reference .combos-info-item { min-width:0; line-height:1.35; }
+@media (min-width:1000px) and (max-width:1279px) {
+ .fidelity-reference .combos-top { grid-template-columns:1fr; }
+ .fidelity-reference .combos-intro p { max-width:none; }
+}
+@media (max-width:999px) {
+ .fidelity-reference .combos-top { display:block; }
+ .fidelity-reference .combos-intro { margin-bottom:25px; }
+ .fidelity-reference .combos-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:620px) {
+ .fidelity-reference .combos-grid { gap:18px 10px; }
+ .fidelity-reference .combos-grid :is(.combo-card,.other-options-card) { display:flex; flex-direction:column; align-items:stretch; padding:12px 10px; gap:0; }
+ .fidelity-reference .combos-grid :is(.combo-card,.other-options-card) .combo-thumb { height:100px; aspect-ratio:auto; width:100%; margin-bottom:7px; }
+ .fidelity-reference .combos-grid :is(.combo-body,.other-options-body) { display:flex; flex-direction:column; flex:1; padding:0; min-width:0; }
+ .fidelity-reference .combos-grid :is(.combo-body,.other-options-body) h3 { font-size:18px; margin:3px 0; }
+ .fidelity-reference .combos-grid .combo-price-block { display:block; margin:10px 0; }
+ .fidelity-reference .combos-grid .total-column { border:0; padding:0; margin-top:7px; }
+ .fidelity-reference .combos-grid .combo-btn { margin-top:auto; min-height:44px; }
+ .fidelity-reference .combos-grid .other-options-list { margin:10px 0; }
+}
+/* Blocos de texto flexíveis: manter proporções originais como altura mínima. */
+@media(min-width:1000px) {
+ .fidelity-reference .recipes-section { height:auto; min-height:calc(189 * var(--q)); }
+ .fidelity-reference .recipes-layout { height:auto; min-height:calc(150 * var(--q)); }
+ .fidelity-reference .recipes-cards { align-items:stretch; }
+ .fidelity-reference .recipe-card { height:auto; min-height:calc(150 * var(--q)); }
+ .fidelity-reference .recipe-card-body { height:auto; min-height:calc(65 * var(--q)); flex:1; }
+ .fidelity-reference .recipe-card-body :is(strong,span) { white-space:normal; overflow:visible; text-overflow:clip; }
+ .fidelity-reference .assistant-section { height:auto; min-height:calc(239 * var(--q)); }
+ .fidelity-reference .assistant-layout { height:auto; min-height:calc(214 * var(--q)); }
+ .fidelity-reference .assistant-card { height:auto; min-height:calc(214 * var(--q)); }
+ .fidelity-reference .steps-section { height:auto; min-height:calc(91 * var(--q)); }
+ .fidelity-reference .steps-layout { height:auto; min-height:calc(71 * var(--q)); }
+ .fidelity-reference .why-section { height:auto; min-height:calc(168 * var(--q)); }
+ .fidelity-reference .why-layout,.fidelity-reference .why-grid { height:auto; min-height:calc(123 * var(--q)); }
+ .fidelity-reference .about-section { height:auto; min-height:calc(168 * var(--q)); }
+ .fidelity-reference .about-grid { height:auto; min-height:calc(133 * var(--q)); }
+ .fidelity-reference .footer-legal { height:auto; min-height:32px; flex-wrap:wrap; }
+}
+
+/* Alvos acessíveis sem aumentar os pontos visuais do carrossel. */
+.fidelity-reference .carousel-dot { width:28px; height:28px; flex:0 0 28px; }
+.fidelity-reference .carousel-controls { min-height:28px; }
+
+/* A prévia acomoda todos os pratos sem cortar a última linha. */
+.fidelity-reference .assistant-phone { height:auto; min-height:calc(235 * var(--q)); }
+.fidelity-reference .phone-list { max-height:none; overflow:visible; }
+.fidelity-reference .why-item { min-width:0; }
+.fidelity-reference .why-item :is(h3,p) { width:auto; max-width:100%; white-space:normal; overflow-wrap:break-word; }
+@media(max-width:999px) {
+ .fidelity-reference .assistant-phone { min-height:0; }
+ .fidelity-reference .why-item :is(h3,p) { margin-inline:0; }
+}
