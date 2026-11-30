@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const catalog = document.getElementById('cardapio');
   const closeButton = document.getElementById('closeCatalogBtn');
   const main = document.getElementById('conteudo');
-  const background = [document.querySelector('.site-header'), document.querySelector('.site-footer'), ...main.children].filter(el => el !== catalog);
+  const background = [document.querySelector('.site-header'), document.querySelector('.site-footer'), document.querySelector('.wa-bubble'), ...main.children].filter(el => el && el !== catalog);
   let catalogReturnFocus = null;
   const currentOverlay = () => document.querySelector('.overlay.is-open');
   function syncInert() {
