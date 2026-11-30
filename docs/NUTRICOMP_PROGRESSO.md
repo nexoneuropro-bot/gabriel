@@ -87,3 +87,8 @@ Verificação nesta revisão: 360, 390, 768 e 1440 px sem largura excedente; men
 ## 29/11/2026 — PR 1, contrato visual 95
 
 Uma revisão coordenada da home com o pacote obrigatório 00–06, preservando operações. CTA com reflexo único e foco no catálogo; rotina mista/almoço+jantar; limite de duas unidades de frutos do mar, valor sob confirmação e solicitação sem cobrança. Evidências e PASS/FAIL: [relatório](nutricomp-visual-95/RELATORIO.md), [desktop 1440×900](nutricomp-visual-95/1440x900.jpg), [mobile390×844](nutricomp-visual-95/390x844.jpg), [comparação](nutricomp-visual-95/comparacao.html). Contraste AA completo pendente, vínculo foto/SKU não confirmado, aceite estético >=9,5 exclusivo do proprietário. Demonstração noindex; HostGator, domínio, gestão e cozinha sem alteração. Parada para aprovação, sem próxima sprint.
+
+
+## 29/11/2026 — Fechamento visual restrito solicitado pelo proprietário
+
+PR1: cartões uniformizados com mídia já produzida e identificada como ilustração; assistente alinhado ao formulário e imagem lateral da referência; tipografia e espaçamentos ajustados. Sem nova geração de imagem. Funções comerciais preservadas. [Relatório final](nutricomp-entrega-final/RELATORIO.md), [1440×900](nutricomp-entrega-final/1440x900.jpg), [390×844](nutricomp-entrega-final/390x844.jpg), [comparação](nutricomp-entrega-final/comparacao.html). Build e testes existentes passaram. Auditoria AA completa e vínculo foto/SKU pendentes. Sem autonota; aceite9,5 depende do proprietário. Nenhuma alteração na HostGator ou áreas operacionais. Parada para aprovação.
