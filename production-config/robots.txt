@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /profissional/
+Disallow: /gestao/
+Disallow: /cozinha/
+Disallow: /pedido/
+Sitemap: https://www.nutricomp.com.br/sitemap.xml

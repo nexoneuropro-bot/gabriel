@@ -15,12 +15,12 @@
   // These are editorial illustrations, never a claim that the photographed dish
   // is the exact recipe. Keep a consistent preparation family in every preview.
   function phoneThumb(dish) {
-    if (/almôndega/i.test(dish.name)) return 'media/receita-almondegas-massa.webp';
-    if (/panqueca/i.test(dish.name)) return 'media/receita-molho-caseiro.webp';
-    if (dish.group === 'mar') return 'media/receita-peixe-referencia.webp';
-    if (dish.group === 'frango') return 'media/receita-frango-referencia.webp';
-    if (dish.group === 'bovina') return 'media/receita-patinho-referencia.webp';
-    return 'media/receita-proteina-arroz.webp';
+    if (/almôndega/i.test(dish.name)) return 'media/receita-almondegas-massa-160.webp';
+    if (/panqueca/i.test(dish.name)) return 'media/receita-molho-caseiro-160.webp';
+    if (dish.group === 'mar') return 'media/receita-peixe-referencia-160.webp';
+    if (dish.group === 'frango') return 'media/receita-frango-referencia-160.webp';
+    if (dish.group === 'bovina') return 'media/receita-patinho-referencia-160.webp';
+    return 'media/receita-proteina-arroz-160.webp';
   }
 
   const state = {
@@ -37,6 +37,34 @@
 
   let lastFocus = null;
   let catalogMounted = false;
+  const CART_KEY = D.STORAGE_KEY + ':cart';
+
+  function restoreCart() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(CART_KEY));
+      if (!saved || ![10, 20, 30, 'avulsa'].includes(saved.mode)) return;
+      const store = loadStore();
+      state.mode = saved.mode;
+      state.selected = {};
+      let remaining = saved.mode === 'avulsa' ? 9 : saved.mode;
+      let seafood = saved.mode === 'avulsa' ? 9 : D.MAX_SEAFOOD_PER_COMBO;
+      for (const [code, value] of Object.entries(saved.selected || {})) {
+        const dish = store.catalog.find(d => d.code === code && d.active);
+        if (!dish || !Number.isSafeInteger(value) || value <= 0) continue;
+        const qty = Math.min(value, remaining, dish.group === 'mar' ? seafood : remaining);
+        if (qty > 0) state.selected[code] = qty;
+        remaining -= qty;
+        if (dish.group === 'mar') seafood -= qty;
+      }
+      state.goalSummary = typeof saved.goalSummary === 'string' ? saved.goalSummary.slice(0, 180) : 'Seleção manual';
+    } catch {}
+  }
+
+  function persistCart() {
+    try {
+      localStorage.setItem(CART_KEY, JSON.stringify({ mode: state.mode, selected: state.selected, goalSummary: state.goalSummary }));
+    } catch {}
+  }
 
   function formatWhatsAppMask(raw) {
     let d = D.cleanDigits(raw);
@@ -148,6 +176,7 @@
 
   function renderBuilder(forceGrid = true) {
     const store = loadStore();
+    persistCart();
     syncComboPrices(store);
 
     const qty = totalSelected();
@@ -745,6 +774,7 @@
 
   /* ==================== EVENTS & INIT ==================== */
   function init() {
+    restoreCart();
     const nav = $('mainNav');
     const toggle = $('navToggle');
     toggle.addEventListener('click', () => {
@@ -964,7 +994,12 @@
         syncDots(positions, currentSlide);
       }, { passive: true });
       window.addEventListener('resize', () => goToSlide(currentSlide));
-      syncDots(stops(), currentSlide);
+      // Measure after the browser has laid out all initial DOM updates.
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(() => syncDots(stops(), currentSlide)).observe(track);
+      } else {
+        window.addEventListener('load', () => syncDots(stops(), currentSlide), { once: true });
+      }
     }
 
     window.addEventListener('storage', () => {
@@ -973,6 +1008,7 @@
     });
     syncDeliveryPanel();
     renderPhonePreview();
+    if (totalSelected() > 0) renderBuilder(false);
     try {
       const existingRaw = localStorage.getItem(D.STORAGE_KEY);
       if (existingRaw) {

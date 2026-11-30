@@ -11,12 +11,15 @@
   <link rel="preload" as="font" href="fonts/fraunces-600.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/fraunces-500-italic.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/inter-latin.woff2" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="media/hero-referencia.webp" media="(max-width: 680px)" fetchpriority="high">
-  <link rel="preload" as="image" href="media/hero-referencia.webp" media="(min-width: 681px)" fetchpriority="high">
+  
+  
+  <link rel="preload" as="image" href="media/hero-referencia-960.webp" media="(max-width:680px)" fetchpriority="high">
+  <link rel="preload" as="image" href="media/hero-referencia-1536.webp" imagesrcset="media/hero-referencia-1536.webp 1536w, media/hero-referencia.webp 2176w" imagesizes="100vw" media="(min-width:681px)" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="editorial.css">
   <link rel="stylesheet" href="fidelity.css">
-</head>
+  <link rel="stylesheet" href="homologacao.css">
+<link rel="canonical" href="https://nutricomp-previa-2026.netlify.app/"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://nutricomp-previa-2026.netlify.app/"><meta property="og:type" content="website"><meta property="og:title" content="Nutricomp | Marmitas congeladas de 350 g em São Paulo"><meta property="og:description" content="Comida de verdade para sua rotina. Conheça as receitas e monte seu combo."><meta property="og:image" content="https://nutricomp-previa-2026.netlify.app/media/hero-referencia.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Nutricomp","legalName":"Nutricomp Companhia de Nutrição Ltda.","telephone":"+55-11-93394-4302","address":{"@type":"PostalAddress","streetAddress":"Rua Comendador José Xavier Gouveia, 26","addressLocality":"São Paulo","addressRegion":"SP","postalCode":"01319-060","addressCountry":"BR"},"sameAs":["https://www.instagram.com/nutricaonutricomp/"]}</script></head>
 <body class="fidelity-reference">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
 
@@ -77,9 +80,9 @@
     <section class="hero" aria-labelledby="heroTitle">
       <div class="hero-media">
         <picture>
-          <source media="(max-width: 680px)" srcset="media/hero-referencia.webp" type="image/webp">
-          <source srcset="media/hero-referencia.webp" type="image/webp">
-          <img src="media/hero-referencia.webp" alt="Apresentação ilustrativa: marmita transparente com frango fatiado, grãos e vegetais, azeite, ervas e madeira" width="1280" height="853" fetchpriority="high" decoding="async">
+          <source media="(max-width: 680px)" srcset="media/hero-referencia-960.webp" type="image/webp">
+          <source sizes="100vw" srcset="media/hero-referencia-1536.webp 1536w, media/hero-referencia.webp 2176w" type="image/webp">
+          <img src="media/hero-referencia.webp" alt="Apresentação ilustrativa: marmita transparente com frango fatiado, grãos e vegetais, azeite, ervas e madeira" width="2176" height="722" fetchpriority="high" decoding="async">
         </picture>
       </div>
       <div class="hero-shade" aria-hidden="true"></div>
@@ -127,10 +130,10 @@
           <div class="recipes-intro">
             <h2 class="section-heading" id="receitasTitle">Conheça nossas<br> receitas<span class="copper-rule" aria-hidden="true"></span></h2>
             <p>Variedade de pratos equilibrados, com ingredientes selecionados e o sabor caseiro que você já conhece.</p>
-            <a class="btn btn-primary" href="#cardapio">Ver cardápio completo <span aria-hidden="true">›</span></a>
+            <a class="btn btn-primary" href="cardapio/">Ver cardápio completo <span aria-hidden="true">›</span></a>
           </div>
 
-          <div class="recipes-carousel" role="region" aria-label="Receitas Nutricomp"><div class="recipes-cards" id="recipesTrack" tabindex="0" aria-label="Deslize para conhecer as receitas"><a class="recipe-card" href="#cardapio" data-quick-filter="frango"><div class="recipe-card-img"><img src="media/receita-frango-referencia.webp" alt="Apresentação ilustrativa: frango com 7 grãos e purê de mandioquinha" width="960" height="506" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Frango com arroz</strong><span>7 grãos e purê de mandioquinha</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img src="media/receita-patinho-referencia.webp" alt="Apresentação ilustrativa: patinho desfiado com arroz 7 grãos e legumes" width="960" height="506" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Patinho desfiado</strong><span>com arroz 7 grãos e legumes</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="mar"><div class="recipe-card-img"><img src="media/receita-peixe-referencia.webp" alt="Apresentação ilustrativa: filé de peixe com arroz 7 grãos e legumes" width="960" height="506" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Filé de peixe</strong><span>com arroz 7 grãos e legumes</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img src="media/receita-almondegas-massa.webp" alt="Apresentação ilustrativa: almôndega de carne com macarrão integral" width="960" height="506" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Almôndega de carne</strong><span>com macarrão integral</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img src="media/receita-molho-caseiro.webp" alt="Apresentação ilustrativa: panqueca integral com carne de patinho" width="960" height="506" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Panqueca integral</strong><span>com carne de patinho</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="frango"><div class="recipe-card-img"><img src="media/receita-pure-legumes.webp" alt="Apresentação ilustrativa: frango em crosta com purê de mandioquinha" width="960" height="506" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Frango em crosta</strong><span>com purê de mandioquinha</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a></div><button type="button" class="recipe-nav recipe-prev" id="recipesPrev" aria-label="Receitas anteriores">‹</button><button type="button" class="recipe-nav recipe-next" id="recipesNext" aria-label="Próximas receitas">›</button></div></div><p class="recipe-disclosure">Apresentações ilustrativas identificadas. A composição de cada receita está no cardápio.</p></div></section>
+          <div class="recipes-carousel" role="region" aria-label="Receitas Nutricomp"><div class="recipes-cards" id="recipesTrack" tabindex="0" aria-label="Deslize para conhecer as receitas"><a class="recipe-card" href="#cardapio" data-quick-filter="frango"><div class="recipe-card-img"><img srcset="media/receita-frango-referencia-320.webp 320w, media/receita-frango-referencia-640.webp 640w, media/receita-frango-referencia.webp 960w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-frango-referencia.webp" alt="Apresentação ilustrativa: frango com 7 grãos e purê de mandioquinha" width="960" height="506" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Frango com arroz</strong><span>7 grãos e purê de mandioquinha</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img srcset="media/receita-patinho-referencia-320.webp 320w, media/receita-patinho-referencia-640.webp 640w, media/receita-patinho-referencia.webp 960w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-patinho-referencia.webp" alt="Apresentação ilustrativa: patinho desfiado com arroz 7 grãos e legumes" width="960" height="505" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Patinho desfiado</strong><span>com arroz 7 grãos e legumes</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="mar"><div class="recipe-card-img"><img srcset="media/receita-peixe-referencia-320.webp 320w, media/receita-peixe-referencia-640.webp 640w, media/receita-peixe-referencia.webp 960w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-peixe-referencia.webp" alt="Apresentação ilustrativa: filé de peixe com arroz 7 grãos e legumes" width="960" height="505" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Filé de peixe</strong><span>com arroz 7 grãos e legumes</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img srcset="media/receita-almondegas-massa-320.webp 320w, media/receita-almondegas-massa.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-almondegas-massa.webp" alt="Apresentação ilustrativa: almôndega de carne com macarrão integral" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Almôndega de carne</strong><span>com macarrão integral</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="bovina"><div class="recipe-card-img"><img srcset="media/receita-molho-caseiro-320.webp 320w, media/receita-molho-caseiro.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-molho-caseiro.webp" alt="Apresentação ilustrativa: panqueca integral com carne de patinho" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Panqueca integral</strong><span>com carne de patinho</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a><a class="recipe-card" href="#cardapio" data-quick-filter="frango"><div class="recipe-card-img"><img srcset="media/receita-pure-legumes-320.webp 320w, media/receita-pure-legumes.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-pure-legumes.webp" alt="Apresentação ilustrativa: frango em crosta com purê de mandioquinha" width="627" height="470" loading="lazy" decoding="async"><small class="photo-label">Imagem ilustrativa</small></div><div class="recipe-card-body"><strong>Frango em crosta</strong><span>com purê de mandioquinha</span><svg class="card-leaf" viewBox="0 0 55 55" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M27 48C7 41 5 22 5 15c16 3 24 15 22 33Zm0 0C25 27 34 9 50 5c-1 19-9 34-23 43Z"/></svg></div></a></div><button type="button" class="recipe-nav recipe-prev" id="recipesPrev" aria-label="Receitas anteriores">‹</button><button type="button" class="recipe-nav recipe-next" id="recipesNext" aria-label="Próximas receitas">›</button></div></div><p class="recipe-disclosure">Apresentações ilustrativas identificadas. A composição de cada receita está no cardápio.</p></div></section>
 
     <!-- 4. ASSISTENTE "ME AJUDE A ESCOLHER" + PRÉVIA DINÂMICA EM CELULAR -->
     <section class="assistant-section" id="assistente" aria-labelledby="assistenteTitle">
@@ -244,35 +247,35 @@
           </div>
           <div class="phone-list" id="phoneLiveList">
             <div class="phone-item">
-              <img src="media/receita-pure-legumes.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <img srcset="media/receita-pure-legumes-320.webp 320w, media/receita-pure-legumes.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-pure-legumes.webp" alt="" width="627" height="470" loading="lazy" decoding="async">
               <div>
                 <strong>Frango com arroz 7 grãos e purê de mandioquinha</strong>
                 <small>6 unidades · 350 g</small>
               </div>
             </div>
             <div class="phone-item">
-              <img src="media/receita-molho-caseiro.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <img srcset="media/receita-molho-caseiro-320.webp 320w, media/receita-molho-caseiro.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-molho-caseiro.webp" alt="" width="627" height="470" loading="lazy" decoding="async">
               <div>
                 <strong>Búrguer de patinho com arroz 7 grãos e legumes</strong>
                 <small>6 unidades · 350 g</small>
               </div>
             </div>
             <div class="phone-item">
-              <img src="media/receita-almondegas-massa.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <img srcset="media/receita-almondegas-massa-320.webp 320w, media/receita-almondegas-massa.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-almondegas-massa.webp" alt="" width="627" height="470" loading="lazy" decoding="async">
               <div>
                 <strong>Sobrecoxa com arroz integral 7 grãos, feijão, cenoura, ervilha e brócolis</strong>
                 <small>6 unidades · 350 g</small>
               </div>
             </div>
             <div class="phone-item">
-              <img src="media/receita-proteina-arroz.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <img srcset="media/receita-proteina-arroz-320.webp 320w, media/receita-proteina-arroz.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-proteina-arroz.webp" alt="" width="627" height="470" loading="lazy" decoding="async">
               <div>
                 <strong>Patinho desfiado com arroz 7 grãos e legumes</strong>
                 <small>6 unidades · 350 g</small>
               </div>
             </div>
             <div class="phone-item">
-              <img src="media/receita-pure-legumes.webp" alt="" width="44" height="36" loading="lazy" decoding="async">
+              <img srcset="media/receita-pure-legumes-320.webp 320w, media/receita-pure-legumes.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-pure-legumes.webp" alt="" width="627" height="470" loading="lazy" decoding="async">
               <div>
                 <strong>Frango em crosta com purê de mandioquinha</strong>
                 <small>6 unidades · 350 g</small>
@@ -311,8 +314,8 @@
           <div class="combos-grid">
             <article class="combo-card is-featured" data-combo-card="30">
               <div class="combo-thumb">
-                <span class="combo-badge">Mais escolhido</span>
-                <img src="media/combos-recorte-referencia.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes empilhadas" width="720" height="540" loading="lazy" decoding="async">
+                <span class="combo-badge">Melhor custo por unidade</span>
+                <img srcset="media/combos-recorte-referencia-320.webp 320w, media/combos-recorte-referencia.webp 640w" sizes="(max-width:680px) 36vw, 12vw" src="media/combos-recorte-referencia.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes empilhadas" width="640" height="640" loading="lazy" decoding="async">
               </div>
               <div class="combo-body">
                 <small class="combo-prefix">Combo de</small>
@@ -328,7 +331,7 @@
 
             <article class="combo-card" data-combo-card="20">
               <div class="combo-thumb">
-                <img src="media/combos-recorte-referencia.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes variadas" width="720" height="540" loading="lazy" decoding="async">
+                <img srcset="media/combos-recorte-referencia-320.webp 320w, media/combos-recorte-referencia.webp 640w" sizes="(max-width:680px) 36vw, 12vw" src="media/combos-recorte-referencia.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes variadas" width="640" height="640" loading="lazy" decoding="async">
               </div>
               <div class="combo-body">
                 <small class="combo-prefix">Combo de</small>
@@ -344,7 +347,7 @@
 
             <article class="combo-card" data-combo-card="10">
               <div class="combo-thumb">
-                <img src="media/combos-recorte-referencia.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes para experimentar o cardápio" width="720" height="540" loading="lazy" decoding="async">
+                <img srcset="media/combos-recorte-referencia-320.webp 320w, media/combos-recorte-referencia.webp 640w" sizes="(max-width:680px) 36vw, 12vw" src="media/combos-recorte-referencia.webp" alt="Apresentação ilustrativa de marmitas de 350 g em embalagens transparentes para experimentar o cardápio" width="640" height="640" loading="lazy" decoding="async">
               </div>
               <div class="combo-body">
                 <small class="combo-prefix">Combo de</small>
@@ -361,7 +364,7 @@
             <aside class="other-options-card" aria-label="Outras opções de pedido">
               <div class="combo-thumb">
                 <span class="combo-badge" style="background:#0B2E21;color:#F4C48A;border:1px solid rgba(226,161,109,0.5)">1 a 9 unidades</span>
-                <img src="media/receita-proteina-arroz.webp" alt="Marmita avulsa de 350 g em embalagem transparente com proteína fatiada, arroz e legumes" width="627" height="470" loading="lazy" decoding="async">
+                <img srcset="media/receita-proteina-arroz-320.webp 320w, media/receita-proteina-arroz.webp 627w" sizes="(max-width:680px) 68vw, (max-width:1000px) 35vw, 17vw" src="media/receita-proteina-arroz.webp" alt="Marmita avulsa de 350 g em embalagem transparente com proteína fatiada, arroz e legumes" width="627" height="470" loading="lazy" decoding="async">
               </div>
               <div class="other-options-body">
                 <h3>Outras opções</h3><p class="avulsas-range">(1 a 9 unidades)</p>
@@ -390,7 +393,7 @@
         <div class="why-intro-col">
           <h2 class="section-heading" id="beneficiosTitle">Por que escolher<br>a&nbsp;Nutricomp?</h2>
           <div class="why-dish-accent" aria-hidden="true">
-            <img src="media/prato-recorte-referencia.webp" alt="" width="1200" height="1250" loading="lazy" decoding="async">
+            <img src="media/prato-recorte-referencia.webp" alt="" width="800" height="533" loading="lazy" decoding="async">
           </div>
         </div>
 
@@ -512,27 +515,27 @@
         <div class="real-carousel" aria-roledescription="carousel" aria-label="Fotos reais da cozinha Nutricomp">
           <div class="real-carousel-track" id="realCarouselTrack">
             <figure class="real-carousel-slide">
-              <img src="media/reais/F02_18.webp" alt="Proteína fatiada com arroz integral 7 grãos, ervilha, cenoura e brócolis na cozinha Nutricomp" width="1200" height="1250" loading="lazy" decoding="async">
+              <img srcset="media/reais/F02_18-640.webp 640w, media/reais/F02_18.webp 1400w" sizes="(max-width:680px) 72vw, (max-width:1000px) 30vw, 14vw" src="media/reais/F02_18.webp" alt="Proteína fatiada com arroz integral 7 grãos, ervilha, cenoura e brócolis na cozinha Nutricomp" width="1400" height="1500" loading="lazy" decoding="async">
               <figcaption>Proteína fatiada com arroz integral 7 grãos e legumes frescos.</figcaption>
             </figure>
             <figure class="real-carousel-slide">
-              <img src="media/reais/F01_03.webp" alt="Almôndegas ao molho caseiro com macarrão em embalagem transparente de 350 g" width="1600" height="1200" loading="lazy" decoding="async">
+              <img srcset="media/reais/F01_03-640.webp 640w, media/reais/F01_03.webp 1500w" sizes="(max-width:680px) 72vw, (max-width:1000px) 30vw, 14vw" src="media/reais/F01_03.webp" alt="Almôndegas ao molho caseiro com macarrão em embalagem transparente de 350 g" width="1500" height="1125" loading="lazy" decoding="async">
               <figcaption>Almôndegas ao molho caseiro na embalagem transparente de 350&nbsp;g.</figcaption>
             </figure>
             <figure class="real-carousel-slide">
-              <img src="media/reais/F02_04.webp" alt="Marmitas de 350 g com purê dourado, cubos de frango temperado e brócolis" width="1200" height="1600" loading="lazy" decoding="async">
+              <img srcset="media/reais/F02_04-640.webp 640w, media/reais/F02_04.webp 1125w" sizes="(max-width:680px) 72vw, (max-width:1000px) 30vw, 14vw" src="media/reais/F02_04.webp" alt="Marmitas de 350 g com purê dourado, cubos de frango temperado e brócolis" width="1125" height="1500" loading="lazy" decoding="async">
               <figcaption>Porções de 350&nbsp;g com purê, proteína temperada e brócolis.</figcaption>
             </figure>
             <figure class="real-carousel-slide">
-              <img src="media/reais/F02_20.webp" alt="Filé de peixe grelhado com legumes em embalagem transparente Nutricomp" width="1200" height="1600" loading="lazy" decoding="async">
+              <img srcset="media/reais/F02_20-640.webp 640w, media/reais/F02_20.webp 1125w" sizes="(max-width:680px) 72vw, (max-width:1000px) 30vw, 14vw" src="media/reais/F02_20.webp" alt="Filé de peixe grelhado com legumes em embalagem transparente Nutricomp" width="1125" height="1500" loading="lazy" decoding="async">
               <figcaption>Filé de peixe grelhado com legumes na medida certa.</figcaption>
             </figure>
             <figure class="real-carousel-slide">
-              <img src="media/reais/F01_02.webp" alt="Marmitas de almôndegas e macarrão com manjericão fresco prontas para resfriamento" width="1600" height="1200" loading="lazy" decoding="async">
+              <img srcset="media/reais/F01_02-640.webp 640w, media/reais/F01_02.webp 1500w" sizes="(max-width:680px) 72vw, (max-width:1000px) 30vw, 14vw" src="media/reais/F01_02.webp" alt="Marmitas de almôndegas e macarrão com manjericão fresco prontas para resfriamento" width="1500" height="1125" loading="lazy" decoding="async">
               <figcaption>Preparo sob demanda com ervas frescas antes do congelamento.</figcaption>
             </figure>
-            <figure class="real-carousel-slide"><img src="media/preparo-real-legumes.jpeg" alt="Preparo real de legumes na cozinha Nutricomp" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>O cuidado no preparo dos legumes.</figcaption></figure>
-            <figure class="real-carousel-slide"><img src="media/marmita-real-destaque.jpeg" alt="Marmita real Nutricomp em embalagem transparente" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Comida de verdade na embalagem transparente.</figcaption></figure>
+            <figure class="real-carousel-slide"><img srcset="media/preparo-real-legumes-640.webp 640w, media/preparo-real-legumes.jpeg 1200w" sizes="(max-width:680px) 72vw, (max-width:1000px) 30vw, 14vw" src="media/preparo-real-legumes.jpeg" alt="Preparo real de legumes na cozinha Nutricomp" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>O cuidado no preparo dos legumes.</figcaption></figure>
+            <figure class="real-carousel-slide"><img srcset="media/marmita-real-destaque-640.webp 640w, media/marmita-real-destaque.jpeg 1600w" sizes="(max-width:680px) 72vw, (max-width:1000px) 30vw, 14vw" src="media/marmita-real-destaque.jpeg" alt="Marmita real Nutricomp em embalagem transparente" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Comida de verdade na embalagem transparente.</figcaption></figure>
           </div>
           <div class="carousel-controls">
             <div class="carousel-dots" id="realCarouselDots" aria-label="Selecionar foto">
@@ -558,7 +561,8 @@
           <strong>NUTRICOMP<sup>®</sup></strong>
           <small>COMIDA DE VERDADE</small>
         </span>
-      </a></div><a class="footer-contact" href="https://wa.me/5511933944302" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16a9 9 0 1 0-15 3l-2 3 5-1a9 9 0 0 0 12-5Z"/><path d="M8 7c0 5 4 9 9 9l1-3-3-1-1 1-3-3 1-1-1-3Z"/></svg><span>Fale com a gente<br>pelo WhatsApp<strong>(11) 93394-4302</strong></span></a><a class="footer-contact" href="https://www.instagram.com/nutricaonutricomp/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg><span>Instagram<strong>@nutricaonutricomp</strong></span></a><address class="footer-address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua Comendador José Xavier Gouveia, 26<br>Bela Vista · São Paulo/SP · CEP 01319-060</span></address><div class="footer-cnpj"><span>CNPJ</span><strong>24.548.092/0001-07</strong></div></div><div class="wrap footer-legal"><span>© 2026 Nutricomp Companhia de Nutrição Ltda.</span><nav aria-label="Links institucionais"><a href="contato/index.html">Contato</a><a href="privacidade/index.html">Política de privacidade</a><a class="professional-link" href="profissional/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Acesso profissional</a></nav></div></footer>
+      </a></div><a class="footer-contact" href="https://wa.me/5511933944302" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16a9 9 0 1 0-15 3l-2 3 5-1a9 9 0 0 0 12-5Z"/><path d="M8 7c0 5 4 9 9 9l1-3-3-1-1 1-3-3 1-1-1-3Z"/></svg><span>Fale com a gente<br>pelo WhatsApp<strong>(11) 93394-4302</strong></span></a><a class="footer-contact" href="https://www.instagram.com/nutricaonutricomp/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg><span>Instagram<strong>@nutricaonutricomp</strong></span></a><address class="footer-address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua Comendador José Xavier Gouveia, 26<br>Bela Vista · São Paulo/SP · CEP 01319-060</span></address><div class="footer-cnpj"><span>CNPJ</span><strong>24.548.092/0001-07</strong></div></div><div class="wrap footer-legal"><span>© 2026 Nutricomp Companhia de Nutrição Ltda.</span><nav aria-label="Links institucionais"><a href="contato/index.html">Contato</a><a href="cardapio/">Cardápio completo</a>
+          <a href="privacidade/index.html">Política de privacidade</a><a class="professional-link" href="profissional/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Acesso profissional</a></nav></div></footer>
 
   <!-- BALÃO FLUTUANTE WHATSAPP DE CONTATO -->
   

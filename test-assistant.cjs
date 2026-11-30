@@ -35,7 +35,7 @@ const context = {
 };
 const source = fs.readFileSync(path.join(project, 'demo/app.js'), 'utf8').replace(
   "document.addEventListener('DOMContentLoaded', init);",
-  'globalThis.audit = { state, buildAssistantSuggestion, renderPhonePreview, handleCheckoutSubmit };'
+  'globalThis.audit = { state, buildAssistantSuggestion, renderPhonePreview, handleCheckoutSubmit, restoreCart, persistCart };'
 );
 vm.runInNewContext(source, context);
 const { state, buildAssistantSuggestion: suggest, renderPhonePreview, handleCheckoutSubmit } = context.audit;
@@ -117,6 +117,30 @@ assert.ok(!message.includes('CPF'));
 assert.match(resultHtml, /target="_blank" rel="noopener noreferrer"/);
 console.log('PASS — checkout prepares the correct WhatsApp message for manual confirmation without internal route or document');
 
+// Reload round trip: keep the cart, prune disabled recipes and enforce limits
+// again when a locally stored cart is stale or has been modified.
+state.mode = 20;
+state.selected = {'1': 12, '13': 2};
+context.audit.persistCart();
+state.mode = 10;
+state.selected = {};
+context.audit.restoreCart();
+assert.equal(state.mode, 20);
+assert.equal(state.selected['1'], 12);
+assert.equal(state.selected['13'], 2);
+const staleStore = D.initial(catalog);
+staleStore.catalog.find(d => d.code === '1').active = false;
+storage.set(D.STORAGE_KEY, JSON.stringify(staleStore));
+context.audit.restoreCart();
+assert.equal(state.selected['1'], undefined);
+storage.set(D.STORAGE_KEY, JSON.stringify(D.initial(catalog)));
+storage.set(D.STORAGE_KEY + ':cart', JSON.stringify({mode:10,selected:{'13':8,'2.1':100,'unknown':3}}));
+context.audit.restoreCart();
+assert.equal(state.selected['13'], 2);
+assert.equal(state.selected['2.1'], 8);
+assert.equal(state.selected.unknown, undefined);
+console.log('PASS — cart survives reload and rejects disabled recipes, excess quantities and excess seafood');
+
 // Check the real carousel event handlers against strip geometry, rather than a
 // one-image-per-viewport assumption. Desktop displays five of seven photos.
 const handlers = new Map();
@@ -143,6 +167,7 @@ vm.runInNewContext(carouselSource, {
   document: { querySelectorAll: () => dots },
   window: { matchMedia: () => ({ matches: true }), addEventListener(type, handler) { handlers.set(`window:${type}`, handler); } }
 });
+handlers.get('window:load')();
 assert.equal(dots.filter((dot) => !dot.hidden).length, 3);
 handlers.get('next:click')();
 assert.equal(track.scrollLeft, 110);

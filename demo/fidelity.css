@@ -281,3 +281,31 @@
   .fidelity-reference .footer-cnpj strong{display:inline;margin-left:9px}
   .fidelity-reference .footer-address svg{width:25px;height:25px}
 }
+
+/* Homologação: cards grow with their content instead of clipping commerce text. */
+@media(min-width:1000px){
+ .fidelity-reference .combos-section{height:auto;min-height:calc(204 * var(--q))}
+ .fidelity-reference .combos-top,.fidelity-reference .combos-grid{height:auto;align-items:stretch}
+ .fidelity-reference .combo-card,.fidelity-reference .other-options-card{height:auto;min-height:calc(143 * var(--q))}
+ .fidelity-reference .combo-body,.fidelity-reference .other-options-body{height:auto;min-height:calc(143 * var(--q));padding:calc(14 * var(--q)) calc(12 * var(--q)) calc(13 * var(--q));display:flex;flex-direction:column}
+ .fidelity-reference .combo-thumb{width:calc(65 * var(--q));height:calc(65 * var(--q));left:calc(7 * var(--q));top:calc(13 * var(--q))}
+ .fidelity-reference .combo-card:nth-child(2) .combo-thumb,.fidelity-reference .combo-card:nth-child(3) .combo-thumb{width:calc(62 * var(--q));height:calc(62 * var(--q));left:calc(6 * var(--q));top:calc(14 * var(--q))}
+ .fidelity-reference .combo-body .combo-prefix,.fidelity-reference .combo-body h3,.fidelity-reference .combo-weight{margin-left:calc(65 * var(--q))}
+ .fidelity-reference .combo-body h3{white-space:normal;overflow-wrap:normal;font-size:calc(14 * var(--q));line-height:1.12;min-height:calc(31 * var(--q))}
+ .fidelity-reference .combo-weight{white-space:normal;margin-bottom:calc(13 * var(--q))}
+ .fidelity-reference .combo-price-block{position:static;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:calc(6 * var(--q));margin-top:auto;padding-top:calc(9 * var(--q));border-top:1px solid #ddca9e;align-items:end}
+ .fidelity-reference .total-column{padding-left:calc(5 * var(--q));min-width:0}
+ .fidelity-reference .combo-unit{font-size:calc(16 * var(--q));white-space:nowrap}
+ .fidelity-reference .combo-total{font-size:calc(13 * var(--q));white-space:nowrap;letter-spacing:-.045em}
+ .fidelity-reference .other-options-card .combo-thumb{width:calc(62 * var(--q));height:calc(60 * var(--q))}
+ .fidelity-reference .other-options-body h3{margin-left:calc(60 * var(--q));white-space:normal;line-height:1.15;min-height:calc(30 * var(--q));font-size:calc(13 * var(--q))}
+ .fidelity-reference .avulsas-range{margin-left:calc(60 * var(--q));white-space:normal;line-height:1.2}
+ .fidelity-reference .other-options-list{position:static;margin-top:auto;padding-top:calc(12 * var(--q));font-size:calc(10.5 * var(--q));line-height:1.4}
+ .fidelity-reference .combo-badge{left:calc(60 * var(--q));top:calc(-18 * var(--q))}
+ .fidelity-reference .recipe-card{height:auto;min-height:calc(150 * var(--q))}
+ .fidelity-reference .recipe-card-body{height:auto;min-height:calc(65 * var(--q))}
+ .fidelity-reference .recipes-section{height:auto;min-height:calc(189 * var(--q))}
+ .fidelity-reference .recipes-layout{height:auto}
+ .fidelity-reference .footer-address span{font-size:calc(9.3 * var(--q));white-space:nowrap}
+}
+

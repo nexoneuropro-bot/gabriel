@@ -1,0 +1,1 @@
+Preparação, sem alteração do domínio oficial. URLs existentes /contato/ e /privacidade/ preservadas. Levantar URLs antigas com tráfego no Search Console antes de definir redirecionamentos 301. Não redirecionar receitas divergentes automaticamente.

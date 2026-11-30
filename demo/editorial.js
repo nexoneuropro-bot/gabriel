@@ -85,5 +85,6 @@ document.addEventListener('DOMContentLoaded', () => {
   next.addEventListener('click', () => moveRecipes(1));
   track.addEventListener('scroll', updateRecipes, { passive: true });
   window.addEventListener('resize', updateRecipes);
-  updateRecipes();
+  if ('ResizeObserver' in window) new ResizeObserver(updateRecipes).observe(track);
+  else window.addEventListener('load', updateRecipes, { once: true });
 });
