@@ -82,3 +82,8 @@ Direção adicional solicitada: associar a apresentação a comida natural, erva
 Preservados 350 g, preços 30×17=510, 20×19=380, 10×22=220, frete à parte, demonstração local e ausência de envios reais. Site oficial e HostGator sem alterações. [Desktop](nutricomp-demo/premium-desktop.jpg) · [Celular](nutricomp-demo/premium-mobile.jpg) · [Escolha assistida](nutricomp-demo/premium-assistente.jpg).
 
 Verificação nesta revisão: 360, 390, 768 e 1440 px sem largura excedente; menu móvel abre/fecha; assistente abre; console sem erros observado; testes de regras test-demo.cjs passaram. O percurso completo até resumo fictício havia sido validado na entrega imediatamente anterior e seu código permanece preservado. Aprovação estética continua pendente; não iniciado backend real.
+
+
+## 29/11/2026 — PR 1, contrato visual 95
+
+Uma revisão coordenada da home com o pacote obrigatório 00–06, preservando operações. CTA com reflexo único e foco no catálogo; rotina mista/almoço+jantar; limite de duas unidades de frutos do mar, valor sob confirmação e solicitação sem cobrança. Evidências e PASS/FAIL: [relatório](nutricomp-visual-95/RELATORIO.md), [desktop 1440×900](nutricomp-visual-95/1440x900.jpg), [mobile390×844](nutricomp-visual-95/390x844.jpg), [comparação](nutricomp-visual-95/comparacao.html). Contraste AA completo pendente, vínculo foto/SKU não confirmado, aceite estético >=9,5 exclusivo do proprietário. Demonstração noindex; HostGator, domínio, gestão e cozinha sem alteração. Parada para aprovação, sem próxima sprint.

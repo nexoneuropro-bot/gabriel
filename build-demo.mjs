@@ -12,11 +12,17 @@ fs.writeFileSync(path.join(demo,'catalog.js'),'window.NC_CATALOG='+JSON.stringif
 replace('<title>Nutricomp | Prévia da nova home</title>','<title>Nutricomp | Demonstração de marmitas congeladas 350 g em São Paulo</title>');
 replace("function formSubmit(e){e.preventDefault();","function formSubmit(e){e.preventDefault();if(window.NC_demoValidate&&!window.NC_demoValidate())return;");
 replace("const ids=profile.codes;","const eligible=DISHES.filter(d=>d.active&&!d.quote&&d.group!=='mar'&&(profile.id!=='vegetariano'||d.group==='vegetariano'));const allowed=new Set(eligible.map(d=>d.code));const preferred=profile.codes.filter(id=>allowed.has(id));const ids=preferred.length?preferred:eligible.slice(0,5).map(d=>d.code);if(!ids.length)return {};");
-replace("DISHES.map(d=>{const val=state.selected[d.code]||0;","DISHES.filter(d=>d.active&&!d.quote&&d.group!=='mar').map(d=>{const val=state.selected[d.code]||0;");
+replace("DISHES.map(d=>{const val=state.selected[d.code]||0;","DISHES.filter(d=>d.active&&(!d.quote||d.group==='mar')).map(d=>{const val=state.selected[d.code]||0;");
 replace("${LABELS[d.group]}</small>","${LABELS[d.group]}${d.active?'':' · Indisponível'}</small>");
-replace("document.addEventListener('DOMContentLoaded',main);","window.NC_BRIDGE={DISHES,PRICES,state,chosen,menu,renderBuilder,openCheckout};document.addEventListener('DOMContentLoaded',main);");
+replace("document.addEventListener('DOMContentLoaded',main);","window.NC_BRIDGE={DISHES,PRICES,state,chosen,menu,renderBuilder,openCheckout,beginWizard,PROFILES,distribute,adjust};document.addEventListener('DOMContentLoaded',main);");
 replace('</head>',`<style>.demo-switch{background:#173d2c;color:#fff5e9;padding:12px 22px;font:14px/1.5 system-ui;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.demo-switch nav{display:flex;gap:8px;flex-wrap:wrap}.demo-switch a{padding:7px 10px;border:1px solid #8fa98e;border-radius:24px;text-decoration:none}@media(max-width:620px){.demo-switch{padding:12px 17px}.demo-switch nav{gap:5px}}</style></head>`);
 replace('</body>','<script src="catalog.js"></script><script src="core.js"></script><script src="home.js"></script></body>');
+html=html.replace("d.group==='peixe'||d.group==='suina'", "d.group==='mar'||d.group==='peixe'||d.group==='suina'");
+html=html.replace('</small></div></div>','</small></div><button type="button" class="btn dark" data-select-recipe="'+String.fromCharCode(36)+'{d.code}" '+String.fromCharCode(36)+"{d.active?'':'disabled'}"+'>Montar com esta receita</button></div>');
+html=html.replace('summary.textContent = buildWhatsAppMessage();',"summary.textContent = buildWhatsAppMessage()+('\\nOBSERVAÇÕES: '+(document.getElementById('orderNotes')?.value||'Nenhuma')); ");
+html=html.replace('prato de peixe ou suíno sob consulta.','Frutos do mar e outros itens sob consulta.');
+html=html.replace(/PAGAMENTO: \$\{selectedRadio\('payment'\)\}/g,'PAGAMENTO: somente após aprovação comercial; equipe orientará PIX.');
+html=html.replace('(11) 99999-9999','DDD e número');
 fs.writeFileSync(path.join(demo,'index.html'),premiumHome(refinarHome(html)));
 for(const [route,role,heading,sub,base] of [['gestao','equipe','Gestão Nutricomp','Pedidos, receitas e ofertas na mesma rotina.','../'],['cozinha','cozinha','Cozinha Nutricomp','Somente pedidos confirmados. Sem finanças ou contatos.','../'],['pedido/acompanhar','cliente','Seu pedido, com cuidado.','Acompanhamento ilustrativo de um pedido fictício.','../../']]){
  const dir=path.join(demo,route);fs.mkdirSync(dir,{recursive:true});
