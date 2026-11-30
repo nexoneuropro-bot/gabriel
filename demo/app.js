@@ -17,7 +17,9 @@
   function phoneThumb(dish) {
     if (/almôndega/i.test(dish.name)) return 'media/receita-almondegas-massa.webp';
     if (/panqueca/i.test(dish.name)) return 'media/receita-molho-caseiro.webp';
-    if (/purê|escondidinho/i.test(dish.name)) return 'media/receita-pure-legumes.webp';
+    if (dish.group === 'mar') return 'media/receita-peixe-referencia.webp';
+    if (dish.group === 'frango') return 'media/receita-frango-referencia.webp';
+    if (dish.group === 'bovina') return 'media/receita-patinho-referencia.webp';
     return 'media/receita-proteina-arroz.webp';
   }
 
@@ -127,8 +129,8 @@
       const totalEl = document.querySelector(`[data-total-price="${q}"]`);
       const promoEl = document.querySelector(`[data-promo-note="${q}"]`);
       const modeSub = document.querySelector(`[data-mode-sub="${q}"]`);
-      if (unitEl) unitEl.textContent = `${D.formatMoney(p.total / q)} un.`;
-      if (totalEl) totalEl.textContent = `Total ${D.formatMoney(p.total)}`;
+      if (unitEl) unitEl.textContent = D.formatMoney(p.total / q);
+      if (totalEl) totalEl.textContent = D.formatMoney(p.total);
       if (promoEl) {
         if (p.promotion) {
           promoEl.hidden = false;

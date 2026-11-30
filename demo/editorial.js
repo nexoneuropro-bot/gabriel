@@ -33,6 +33,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const target = event.target.closest('a,button');
     if (!target) return;
     const href = target.getAttribute('href');
+    if (href === '#inicio') {
+      event.preventDefault();
+      window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
     if (href === '#cardapio' || href === '#montagem' || target.matches('[data-choose-combo],#chooseAvulsasBtn,#headerSearchBtn,#headerCartBtn,#applyToCatalogBtn')) {
       if (href) event.preventDefault();
       openCatalog(target);
