@@ -1,0 +1,5 @@
+# EXEMPLO: substituir o hostname, proteger a homologação com acesso restrito
+# no proxy e validar TLS antes de permitir acesso público.
+SEU-HOST-DE-HOMOLOGACAO {
+    reverse_proxy 127.0.0.1:4190
+}

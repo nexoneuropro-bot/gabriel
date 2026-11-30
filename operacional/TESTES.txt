@@ -1,0 +1,42 @@
+
+> nutricomp-operacao@1.1.0 test
+> node test-demo.cjs && node test-assistant.cjs && node test-pilot.cjs && node test-release.cjs
+
+PASS — Preços-base em centavos inteiros (30×17=510, 20×19=380, 10×22=220) e avulsas (25/50)
+PASS — Frutos do mar: permite 0, 1 ou 2 unidades por combo e bloqueia a 3ª unidade
+PASS — Rota Google Maps privada: entrega com acentos, espaços e número gera URL codificada sem API key
+PASS — Rota Google Maps privada: retirada e endereço incompleto NÃO geram rota
+PASS — Rota Google Maps privada: alterar destino ou origem atualiza pedidos não despachados e registra histórico
+PASS — Privacidade estrita: cliente e cozinha NÃO recebem link de rota nem mensagem operacional interna
+PASS — Promoções, vigência, idempotência, bloqueio de prato e sequência cozinha + logística
+
+Resumo: 7/7 PASS
+PASS — 1080 assistant combinations: exact total, real active recipes, deterministic mix, seafood limit
+PASS — routines, mixed work/home context, and meal periods visibly affect the suggestion
+PASS — unavailable dishes are excluded without losing the selected quantity
+PASS — phone displays every recipe and identifies illustrations and exact quantity
+PASS — checkout prepares the correct WhatsApp message for manual confirmation without internal route or document
+PASS — cart survives reload and rejects disabled recipes, excess quantities and excess seafood
+PASS — kitchen strip advances one photo, clamps at the last photo, loops, and updates on resize
+PASS — modal focus waits for inert release, preserves chained dialogs, and falls back inside open catalog
+PASS Raiz pública, catálogo e bloqueio de indexação
+PASS Acesso anônimo bloqueado e CSRF rejeitado
+PASS Login, troca de senha obrigatória e revogação de sessão
+PASS Usuários separados por função
+PASS Pedido recebido e preço calculado no servidor, idempotência
+PASS Validação de preço, quantidades, frutos do mar, catálogo e telefone
+PASS Confirmação, cozinha e retirada
+PASS Rota depende da origem confirmada; privacidade por perfil
+PASS Logística só recebe pedido liberado, agenda, envia e conclui
+PASS Promoções e catálogo compartilhados
+PASS Persistência após reinício, backup e revogação de funcionário
+PASS Catálogo completo: duas opções suínas liberadas e sem bloqueio de edição
+PASS Recuperação de funcionário e revogação de senha
+PASS Cardápio público sincronizado, 23 páginas e canônica local
+14/14 suítes aprovadas
+(node:3554) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS migração da versão anterior: 23 receitas disponíveis
+PASS configuração de produção isolada: canônica, sitemap 27 URLs, noindex privado
+PASS backup SQLite restaurado em diretório isolado
+PASS recuperação local do administrador

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Portal da Cozinha | Nutricomp (Demonstração)</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+
+
+
+  <link rel="stylesheet" href="../admin.css">
+</head>
+<body data-role="cozinha">
+  <div id="demoNav"></div>
+  <main class="shell">
+    <header class="heading">
+      <div>
+        <span class="eyebrow">Nutricomp · Produção</span>
+        <h1 id="pageTitle">Portal da Cozinha</h1>
+        <p class="muted" style="margin:0">Somente pedidos confirmados. Sem contatos completos, sem endereço, sem rota Google Maps e sem dados financeiros.</p>
+      </div>
+      <p class="muted" id="updated"></p>
+    </header>
+
+    <div class="notice" role="status" id="feedback" tabindex="-1" hidden></div>
+
+    <div class="form-grid" style="margin-bottom:18px">
+      <label>Buscar por protocolo ou primeiro nome<input id="kitchenSearch" type="search" placeholder="Ex.: NC-7K4P9Q ou Mariana"></label>
+      <label>Filtrar etapa de produção
+        <select id="kitchenFilter">
+          <option value="all">Todas as etapas</option>
+          <option value="0">Aguardando cozinha</option>
+          <option value="1">Recebido pela cozinha</option>
+          <option value="2">Em preparação</option>
+          <option value="3">Liberado</option>
+          <option value="4">Enviado para agendamento</option>
+        </select>
+      </label>
+    </div>
+
+    <section id="content"></section>
+
+    <footer class="ops-footer">
+      Simulação local do Portal da Cozinha (sem acesso a endereço de entrega, rota Google Maps privada, contatos completos ou financeiro).
+    </footer>
+  </main>
+  <script src="../catalog.js"></script>
+  <script src="../core.js"></script>
+  <script src="../shared.js"></script>
+  <script src="../ops.js"></script>
+</body>
+</html>
